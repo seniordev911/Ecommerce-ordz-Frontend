@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/router';
 import React, { useContext, useState } from 'react';
 import { useCart } from 'react-use-cart';
-import { IoBagCheckOutline, IoClose, IoBagHandle } from 'react-icons/io5';
+import { IoBagCheckOutline, IoClose, IoBagHandle, IoChevronBack } from 'react-icons/io5';
 
 //internal import
 import CartItem from '@component/cart/CartItem';
@@ -47,24 +47,23 @@ const Cart = () => {
         <LoginModal modalOpen={modalOpen} setModalOpen={setModalOpen} />
       )}
       <div className="flex flex-col w-full h-full justify-between items-middle bg-white rounded cursor-pointer">
-        <div className="w-full flex justify-between items-center relative px-5 py-4 border-b bg-indigo-50 border-gray-100">
-          <h2 className="font-semibold font-serif text-lg m-0 text-heading flex items-center">
-            <span className="text-xl mr-2 mb-1">
-              <IoBagCheckOutline />
-            </span>
-            Shopping Cart
-          </h2>
-          <button
+        <div className="w-full flex justify-center items-center relative px-5 py-4 border-b  border-gray-100">
+        <button
             onClick={closeCartDrawer}
-            className="inline-flex text-base items-center justify-center text-gray-500 p-2 focus:outline-none transition-opacity hover:text-red-400"
+            className="text-2xl text-gray-500 absolute left-4 "
           >
-            <IoClose />
-            <span className="font-sens text-sm text-gray-500 hover:text-red-400 ml-1">
-              Close
-            </span>
+                    <IoChevronBack  />
+
           </button>
+
+          <h2 className="font-semibold font-serif text-xl m-0 text-heading flex items-center">
+             Cart
+          </h2>
+          <span > 
+            &nbsp;
+            </span>
         </div>
-        <div className="overflow-y-scroll flex-grow scrollbar-hide w-full max-h-full">
+        <div className="overflow-y-scroll p-5 flex-grow scrollbar-hide flex flex-col gap-2 w-full max-h-full">
           {isEmpty && (
             <div className="flex flex-col h-full justify-center">
               <div className="flex flex-col items-center">
