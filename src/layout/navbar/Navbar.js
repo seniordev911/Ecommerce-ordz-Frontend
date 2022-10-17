@@ -51,7 +51,7 @@ const Navbar = () => {
       {modalOpen && (
         <LoginModal modalOpen={modalOpen} setModalOpen={setModalOpen} />
       )}
-      <div className='p-3 flex justify-between items-center'>
+      <div className='p-3 md:hidden flex justify-between items-center'>
         <div>
         <h1 className='text-3xl mb-3 text-gray-800 font-medium'>
            Hi, {'User' || userInfo.name}
