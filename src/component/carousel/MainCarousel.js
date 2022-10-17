@@ -29,25 +29,25 @@ const MainCarousel = () => {
       >
         {sliderData.map((item, i) => (
           <SwiperSlide
-            className="h-full relative rounded-lg overflow-hidden"
+            className="h-full relative rounded-xl overflow-hidden"
             key={i + 1}
           >
-            <div className="text-sm text-gray-600 hover:text-emerald-dark">
+            <div className="text-sm  text-gray-600 hover:text-emerald-dark">
               <Image
                 layout="responsive"
                 width={950}
-                height={400}
+                height={600}
                 src={item.image}
                 alt={item.title}
                 className="object-cover"
               />
             </div>
-            <div className="absolute top-0 left-0 z-10 p-r-16 flex-col flex w-full h-full place-items-start justify-center">
+            <div className="absolute top-0 py-5 left-0 z-10 p-r-16 flex-col flex w-full h-full place-items-start justify-start">
               <div className="pl-4 pr-12 sm:pl-10 sm:pr-16 w-10/12 lg:w-8/12 xl:w-7/12">
-                <h1 className="mb-2 font-serif text-xl sm:text-lg md:text-2xl line-clamp-1 md:line-clamp-none  lg:line-clamp-none  lg:text-3xl font-bold text-gray-800">
+                <h1 className="mb-2 font-serif text-xl sm:text-lg md:text-2xl md:line-clamp-none  lg:line-clamp-none  lg:text-3xl font-bold text-green-700">
                   {item.title}
                 </h1>
-                <p className="text-base leading-6 text-gray-600 font-sans line-clamp-1  md:line-clamp-none lg:line-clamp-none">
+                <p className="text-base leading-6 text-gray-500 font-sans  md:line-clamp-none lg:line-clamp-none">
                   {item.info}
                 </p>
                 <Link href={item.url}>

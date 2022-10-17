@@ -54,18 +54,12 @@ const Home = ({ products, popularProducts, discountProducts }) => {
             </div>
 
             {/* feature category's */}
-            <div className="bg-gray-100 lg:py-16 py-10">
+            <div className="bg-white lg:py-16 py-10">
               <div className="mx-auto max-w-screen-2xl px-3 sm:px-10">
-                <div className="mb-10 flex justify-center">
-                  <div className="text-center w-full lg:w-2/5">
+                  <div className="text-left mb-5  w-full lg:w-2/5">
                     <h2 className="text-xl lg:text-2xl mb-2 font-serif font-semibold">
-                      Featured Categories
+                      Categories
                     </h2>
-                    <p className="text-base font-sans text-gray-600 leading-6">
-                      Choose your necessary products from this feature
-                      categories.
-                    </p>
-                  </div>
                 </div>
                 <FeatureCategory />
               </div>

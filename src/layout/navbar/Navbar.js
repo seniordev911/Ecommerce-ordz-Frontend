@@ -51,8 +51,28 @@ const Navbar = () => {
       {modalOpen && (
         <LoginModal modalOpen={modalOpen} setModalOpen={setModalOpen} />
       )}
+      <div className='p-3 flex justify-between items-center'>
+        <div>
+        <h1 className='text-3xl mb-3 text-gray-800 font-medium'>
+           Hi, {'User' || userInfo.name}
+         </h1>
+         <p className='text-gray-600 font-normal'>What would you buy today?</p>
 
-      <div className="bg-emerald-500 sticky top-0 z-20">
+        </div>
+
+       
+         <button
+          onClick={toggleCartDrawer}
+          className="h-12 w-12 rounded-xl bg-emerald-500  mr-5 relative whitespace-nowrap inline-flex items-center justify-center text-gray-50 text-lg"
+        >
+          <span className="absolute z-10 top-0 right-0 inline-flex items-center justify-center p-1 h-5 w-5 text-xs font-bold leading-none text-red-100 transform translate-x-1/2 bg-red-500 rounded-full">
+            {totalItems}
+          </span>
+          <FiShoppingCart className="w-6 h-6 drop-shadow-xl" />
+        </button>
+      </div>
+     
+      <div className="bg-white sm:bg-emerald-500 sticky top-0 z-20">
         <div className="max-w-screen-2xl mx-auto px-3 sm:px-10">
           <div className="top-bar h-16 lg:h-auto flex items-center justify-between py-4 mx-auto">
             <Link href="/">
@@ -65,28 +85,29 @@ const Navbar = () => {
                 />
               </a>
             </Link>
-            <div className="w-full transition-all duration-200 ease-in-out lg:flex lg:max-w-[520px] xl:max-w-[750px] 2xl:max-w-[900px] md:mx-12 lg:mx-4 xl:mx-0">
+            <div className="w-full mt-5 transition-all duration-200 ease-in-out lg:flex lg:max-w-[520px] xl:max-w-[750px] 2xl:max-w-[900px] md:mx-12 lg:mx-4 xl:mx-0">
               <div className="w-full flex flex-col justify-center flex-shrink-0 relative z-30">
                 <div className="flex flex-col mx-auto w-full">
                   <form
                     onSubmit={handleSubmit}
-                    className="relative pr-12 md:pr-14 bg-white overflow-hidden shadow-sm rounded-md w-full"
+                    className="relative  overflow-hidden rounded-md w-full"
                   >
+                      <button
+                      aria-label="Search"
+                      type="submit"
+                      className="outline-none text-xl text-gray-800 absolute top-0 left-0 end-0 w-12 md:w-14 h-full flex items-center justify-center transition duration-200 ease-in-out hover:text-heading focus:outline-none"
+                    >
+                      <IoSearchOutline fontWeight={500} />
+                    </button>
                     <label className="flex items-center py-0.5">
                       <input
                         onChange={(e) => setSearchText(e.target.value)}
                         value={searchText}
-                        className="form-input w-full pl-5 appearance-none transition ease-in-out border text-input text-sm font-sans rounded-md min-h-10 h-10 duration-200 bg-white focus:ring-0 outline-none border-none focus:outline-none placeholder-gray-500 placeholder-opacity-75"
-                        placeholder="Search for products (e.g. fish, apple, oil)"
+                        className="form-input w-full pl-12 appearance-none transition ease-in-out border text-input text-sm font-sans rounded-xl min-h-10 h-14 duration-200 bg-gray-100 focus:ring-0 outline-none border-none focus:outline-none placeholder-gray-500 placeholder-opacity-75"
+                        placeholder="Search by items name"
                       />
                     </label>
-                    <button
-                      aria-label="Search"
-                      type="submit"
-                      className="outline-none text-xl text-gray-400 absolute top-0 right-0 end-0 w-12 md:w-14 h-full flex items-center justify-center transition duration-200 ease-in-out hover:text-heading focus:outline-none"
-                    >
-                      <IoSearchOutline />
-                    </button>
+                  
                   </form>
                 </div>
               </div>
