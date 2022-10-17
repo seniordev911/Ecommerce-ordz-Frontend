@@ -11,7 +11,7 @@ const Discount = ({ product, card }) => {
               : 'inline-block text-2xl'
           }
         >
-          ${product.price}
+          {product.price}د.إ
         </span>
       ) : (
         <span
@@ -21,7 +21,7 @@ const Discount = ({ product, card }) => {
               : 'inline-block text-2xl'
           }
         >
-          ${product.originalPrice}
+          {product.originalPrice}د.إ
         </span>
       )}
       {product.discount ? (
@@ -32,7 +32,7 @@ const Discount = ({ product, card }) => {
               : 'text-lg font-normal text-gray-400 ml-1'
           }
         >
-          ${product.originalPrice}
+          {product.originalPrice}د.إ
         </del>
       ) : null}
     </div>

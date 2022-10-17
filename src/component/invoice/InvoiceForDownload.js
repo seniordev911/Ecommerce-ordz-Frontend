@@ -233,7 +233,7 @@ const InvoiceForDownload = ({ data }) => {
                 <View style={styles.tableCol}>
                   <Text style={styles.tableCell}>
                     {' '}
-                    <span style={styles.quantity}>${item.price}.00</span>{' '}
+                    <span style={styles.quantity}>{item.price}.00د.إ</span>{' '}
                   </Text>
                 </View>
 

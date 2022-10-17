@@ -33,7 +33,7 @@ const CartItem = ({ item }) => {
               {item.title}
             </a>
             <div className="font-bold text-sm md:text-base text-heading leading-5">
-              <span>${(item.price * item.quantity).toFixed(2)}</span>
+              <span>{(item.price * item.quantity).toFixed(2)}د.إ</span>
             </div>
           </div>
         </Link>
