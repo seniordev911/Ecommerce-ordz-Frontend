@@ -69,34 +69,38 @@ const Dashboard = ({ title, description, children }) => {
         <Layout
           title={title ? title : 'Dashboard'}
           description={description ? description : 'This is User Dashboard'}
-        >
+        > 
+          
           <div className="mx-auto max-w-screen-2xl px-3 sm:px-10">
             <div className="py-10 lg:py-12 flex flex-col lg:flex-row w-full">
               <div className="flex-shrink-0 w-full lg:w-80 mr-7 lg:mr-10  xl:mr-10 ">
-                <div className="bg-white p-4 sm:p-5 lg:p-8 rounded-md sticky top-32">
+                <div className=" py-4 sm:p-5 lg:p-8 rounded-md sticky top-32">
                   {userSidebar.map((item) => (
                     <span
                       key={item.title}
-                      className="p-2 my-2 flex font-serif items-center rounded-md hover:bg-gray-50 w-full hover:text-emerald-600"
-                    >
-                      <item.icon
-                        className="flex-shrink-0 h-4 w-4"
+                      className="py-2 my-2 flex font-serif items-center rounded-md hover:bg-gray-50 w-full hover:text-emerald-600"
+                    > 
+                     <div className={'p-5 rounded-xl '+ `bg-${item.color}-50 text-${item.color}-500`}>
+                     <item.icon
+                        className="flex-shrink-0 h-5 w-5"
                         aria-hidden="true"
                       />
+                     </div>
+                     
                       <Link href={item.href}>
-                        <a className="inline-flex items-center justify-between ml-2 text-sm font-medium w-full hover:text-emerald-600">
+                        <a className="inline-flex  items-center justify-between ml-3 text-sm font-medium w-full hover:text-emerald-600">
                           {item.title}
                         </a>
                       </Link>
                     </span>
                   ))}
                   <span className="p-2 flex font-serif items-center rounded-md hover:bg-gray-50 w-full hover:text-emerald-600">
-                    <span className="mr-2">
+                    <span className="p-5 rounded-xl '+ bg-red-50 text-red-500">
                       <IoLockOpenOutline />
                     </span>{' '}
                     <button
                       onClick={handleLogOut}
-                      className="inline-flex items-center justify-between text-sm font-medium w-full hover:text-emerald-600"
+                      className="inline-flex ml-3 items-center justify-between text-sm font-medium w-full hover:text-emerald-600"
                     >
                       Logout
                     </button>

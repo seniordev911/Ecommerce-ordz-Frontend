@@ -75,21 +75,25 @@ const userSidebar = [
     title: 'Dashboard',
     href: '/user/dashboard',
     icon: IoGridOutline,
+    color:'indigo'
   },
   {
     title: 'My Orders',
     href: '/user/my-orders',
     icon: IoListOutline,
+    color:'yellow'
   },
   {
     title: 'Update Profile',
     href: '/user/update-profile',
     icon: IoSettingsOutline,
+    color:'emerald'
   },
   {
     title: 'Change Password',
     href: '/user/change-password',
     icon: HiOutlineDocumentText,
+    color:'blue'
   },
 ];
 

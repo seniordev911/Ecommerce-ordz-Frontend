@@ -6,6 +6,14 @@ module.exports = {
     './src/layout/**/*.{js,ts,jsx,tsx}',
     // Add more here
   ],
+  safelist: [
+    'text-blue-500',
+    'text-yellow-500',
+    'bg-yellow-50',
+    'text-indigo-500',
+    'text-blue-500',
+
+  ],
 
   theme: {
     fontFamily: {
