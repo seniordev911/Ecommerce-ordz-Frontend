@@ -37,10 +37,12 @@ const Navbar = () => {
       setSearchText('');
     }
   };
-
+  let user = {name:'User'}
   useEffect(() => {
     if (Cookies.get('userInfo')) {
-      const user = JSON.parse(Cookies.get('userInfo'));
+      console.log(user);
+      user = JSON.parse(Cookies.get('userInfo'));
+      console.log('heelo',user)
       setImageUrl(user.image);
     }
   }, []);
@@ -54,7 +56,7 @@ const Navbar = () => {
       <div className='p-3 md:hidden flex justify-between items-center'>
         <div>
         <h1 className='text-3xl mb-3 text-gray-800 font-medium'>
-           Hi, {'User' || userInfo.name}
+           Hi, {user.name}
          </h1>
          <p className='text-gray-600 font-normal'>What would you buy today?</p>
 

@@ -95,7 +95,7 @@ const Checkout = () => {
                           label="Phone number"
                           name="contact"
                           type="tel"
-                          placeholder="+062-6532956"
+                          placeholder="+0971-6532956"
                         />
 
                         <Error errorName={errors.contact} />
@@ -115,7 +115,7 @@ const Checkout = () => {
                           label="Street address"
                           name="address"
                           type="text"
-                          placeholder="123 Boulevard Rd, Beverley Hills"
+                          placeholder="Box No. 56148"
                         />
                         <Error errorName={errors.address} />
                       </div>
@@ -126,7 +126,7 @@ const Checkout = () => {
                           label="City"
                           name="city"
                           type="text"
-                          placeholder="Los Angeles"
+                          placeholder="Ajman"
                         />
                         <Error errorName={errors.city} />
                       </div>
@@ -137,7 +137,7 @@ const Checkout = () => {
                           label="Country"
                           name="country"
                           type="text"
-                          placeholder="United States"
+                          placeholder="Emirates"
                         />
                         <Error errorName={errors.country} />
                       </div>
@@ -148,7 +148,7 @@ const Checkout = () => {
                           label="ZIP / Postal"
                           name="zipCode"
                           type="text"
-                          placeholder="2345"
+                          placeholder="56148"
                         />
                         <Error errorName={errors.zipCode} />
                       </div>
@@ -160,23 +160,13 @@ const Checkout = () => {
                         <InputShipping
                           handleShippingCost={handleShippingCost}
                           register={register}
-                          value="FedEx"
-                          time="Today"
-                          cost={60}
+                          value="Standary Cost"
+                          time="2-3 days"
+                          cost={10}
                         />
                         <Error errorName={errors.shippingOption} />
                       </div>
 
-                      <div className="col-span-6 sm:col-span-3">
-                        <InputShipping
-                          handleShippingCost={handleShippingCost}
-                          register={register}
-                          value="UPS"
-                          time="7 Days"
-                          cost={20}
-                        />
-                        <Error errorName={errors.shippingOption} />
-                      </div>
                     </div>
                   </div>
 

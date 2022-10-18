@@ -20,35 +20,35 @@ const FooterTop = () => {
             <h3 className="text-xl md:text-2xl lg:text-3xl font-bold font-serif mb-3">
               Get Your Daily Needs From Our Ordrz Store
             </h3>
-            <p className="text-base opacity-90 leading-7">
+            <p className="text-base leading-7">
               There are many products you will find our shop, Choose your daily
               necessary product from our Ordrz shop and get some special
               offer.
             </p>
-            <div className="mt-8">
-              <Link href="https://apps.apple.com/us/app/ordrz/id6443539986">
-                <a className="mx-2" target="_blank" rel="noreferrer">
-                  <Image
-                    width={170}
-                    height={50}
-                    className="mr-2 rounded"
-                    src="/app/app-store.svg"
-                    alt="app store"
-                  />
-                </a>
-              </Link>
-              <Link href="https://play.google.com/store/apps/details?id=com.Ordrz.sale">
-                <a target="_blank" rel="noreferrer">
-                  <Image
-                    width={170}
-                    height={50}
-                    className="rounded"
-                    src="/app/play-store.svg"
-                    alt="app store"
-                  />
-                </a>
-              </Link>
-            </div>
+              <div className="mt-8">
+                <Link href="https://apps.apple.com/us/app/ordrz/id6443539986">
+                  <a className="mx-2" target="_blank" rel="noreferrer">
+                    <Image
+                      width={170}
+                      height={50}
+                      className="mr-2 rounded"
+                      src="/app/app-store.svg"
+                      alt="app store"
+                    />
+                  </a>
+                </Link>
+                <Link href="https://play.google.com/store/apps/details?id=com.Ordrz.sale">
+                  <a target="_blank" rel="noreferrer">
+                    <Image
+                      width={170}
+                      height={50}
+                      className="rounded"
+                      src="/app/play-store.svg"
+                      alt="app store"
+                    />
+                  </a>
+                </Link>
+              </div>
           </div>
           <div className="md:hidden lg:block">
             <div className="flex-grow hidden lg:flex md:flex lg:justify-end">

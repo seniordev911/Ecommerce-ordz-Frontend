@@ -26,7 +26,7 @@ const Invoice = ({ data, printRef }) => {
               </Link>
             </h2>
             <p className="text-sm text-gray-500">
-              Cecilia Chapman, 561-4535 Nulla LA, <br /> United States 96522{' '}
+              Ordrz, Dubai<br /> {' '}
             </p>
           </div>
         </div>

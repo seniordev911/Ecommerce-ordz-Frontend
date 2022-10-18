@@ -24,7 +24,7 @@ module.exports = {
     extend: {colors: {
       transparent: 'transparent',
       current: 'currentColor',
-      'primary':'#1346AF',
+      'primary':'#FF8173',
     },
       height: {
         header: '560px',
