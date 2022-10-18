@@ -28,10 +28,7 @@ const UpdateProfile = () => {
   } = useForm();
 
   const onSubmit = (data) => {
-    if (!imageUrl) {
-      notifyError('Image is required!');
-      return;
-    }
+    
     setLoading(true);
 
     // notifySuccess('For demo this feature is disable!');
