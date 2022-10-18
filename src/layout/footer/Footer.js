@@ -251,14 +251,13 @@ const Footer = () => {
       <div className="mx-auto max-w-screen-2xl px-3 sm:px-10 flex justify-center py-4">
         <p className="text-sm text-gray-500 leading-6">
           Copyright 2022 @{' '}
-          <Link href="https://themeforest.net/user/htmllover">
+          <Link href="#">
             <a
               target="_blank"
               rel="noopener noreferrer"
               className="text-emerald-500"
             >
-              HtmlLover
-            </a>
+Ordrz            </a>
           </Link>
           , All rights reserved.
         </p>
