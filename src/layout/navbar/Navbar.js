@@ -104,7 +104,7 @@ const Navbar = () => {
                       <input
                         onChange={(e) => setSearchText(e.target.value)}
                         value={searchText}
-                        className="form-input w-full pl-12 appearance-none transition ease-in-out border text-input text-sm font-sans rounded-xl min-h-10 h-14 duration-200 bg-gray-100 focus:ring-0 outline-none border-none focus:outline-none placeholder-gray-500 placeholder-opacity-75"
+                        className="form-input w-full pl-12 appearance-none transition ease-in-out border text-input text-base font-sans rounded-xl min-h-10 h-14 duration-200 bg-gray-100 focus:ring-0 outline-none border-none focus:outline-none placeholder-gray-500 placeholder-opacity-75"
                         placeholder="Search by items name"
                       />
                     </label>
