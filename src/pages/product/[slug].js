@@ -188,7 +188,7 @@ const ProductScreen = ({ product, relatedProduct }) => {
                               <li className="flex items-center text-center border border-gray-100 rounded-full hover:bg-primary  mr-2 transition ease-in-out duration-500">
                                 <FacebookShareButton
                                   url={`https://supermarket-plum.vercel.app/product/${router.query.slug}`}
-                                  quote="KachaBazar"
+                                  quote="Ordrz"
                                 >
                                   <FacebookIcon size={32} round />
                                 </FacebookShareButton>
@@ -196,7 +196,7 @@ const ProductScreen = ({ product, relatedProduct }) => {
                               <li className="flex items-center text-center border border-gray-100 rounded-full hover:bg-primary  mr-2 transition ease-in-out duration-500">
                                 <TwitterShareButton
                                   url={`https://supermarket-plum.vercel.app/product/${router.query.slug}`}
-                                  quote="KachaBazar"
+                                  quote="Ordrz"
                                 >
                                   <TwitterIcon size={32} round />
                                 </TwitterShareButton>
@@ -204,7 +204,7 @@ const ProductScreen = ({ product, relatedProduct }) => {
                               <li className="flex items-center text-center border border-gray-100 rounded-full hover:bg-primary  mr-2 transition ease-in-out duration-500">
                                 <RedditShareButton
                                   url={`https://supermarket-plum.vercel.app/product/${router.query.slug}`}
-                                  quote="KachaBazar"
+                                  quote="Ordrz"
                                 >
                                   <RedditIcon size={32} round />
                                 </RedditShareButton>
@@ -212,7 +212,7 @@ const ProductScreen = ({ product, relatedProduct }) => {
                               <li className="flex items-center text-center border border-gray-100 rounded-full hover:bg-primary  mr-2 transition ease-in-out duration-500">
                                 <WhatsappShareButton
                                   url={`https://supermarket-plum.vercel.app/product/${router.query.slug}`}
-                                  quote="KachaBazar"
+                                  quote="Ordrz"
                                 >
                                   <WhatsappIcon size={32} round />
                                 </WhatsappShareButton>
@@ -220,7 +220,7 @@ const ProductScreen = ({ product, relatedProduct }) => {
                               <li className="flex items-center text-center border border-gray-100 rounded-full hover:bg-primary  mr-2 transition ease-in-out duration-500">
                                 <LinkedinShareButton
                                   url={`https://supermarket-plum.vercel.app/product/${router.query.slug}`}
-                                  quote="KachaBazar"
+                                  quote="Ordrz"
                                 >
                                   <LinkedinIcon size={32} round />
                                 </LinkedinShareButton>

@@ -22,7 +22,7 @@ const Faq = () => {
                 {({ open }) => (
                   <>
                     <Disclosure.Button className="flex justify-between w-full px-4 py-3 text-base font-medium text-left text-gray-600 focus:text-primary bg-gray-50 hover:bg-emerald-50 rounded-lg focus:outline-none focus-visible:ring focus-visible:ring-purple-500 focus-visible:ring-opacity-75">
-                      <span>How does the kachabazar work?</span>
+                      <span>How does the Ordrz work?</span>
                       <ChevronUpIcon
                         className={`${
                           open ? 'transform rotate-180 text-primary' : ''
@@ -114,7 +114,7 @@ const Faq = () => {
                 {({ open }) => (
                   <>
                     <Disclosure.Button className="flex justify-between w-full px-4 py-3 text-base font-medium text-left text-gray-600 focus:text-primary bg-gray-50 hover:bg-emerald-50 rounded-lg focus:outline-none">
-                      <span>What is kachabazar EC2 auto scaling?</span>
+                      <span>What is Ordrz EC2 auto scaling?</span>
                       <ChevronUpIcon
                         className={`${
                           open ? 'transform rotate-180 text-primary' : ''
@@ -137,7 +137,7 @@ const Faq = () => {
                   <>
                     <Disclosure.Button className="flex justify-between w-full px-4 py-3 text-base font-medium text-left text-gray-600 focus:text-primary bg-gray-50 hover:bg-emerald-50 rounded-lg focus:outline-none">
                       <span>
-                        What are the benefits of using kachabazar affliate?
+                        What are the benefits of using Ordrz affliate?
                       </span>
                       <ChevronUpIcon
                         className={`${
