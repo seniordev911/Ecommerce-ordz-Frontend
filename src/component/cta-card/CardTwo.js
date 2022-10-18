@@ -13,7 +13,7 @@ const CardTwo = () => {
             </span>
             <h2 className="font-serif text-lg lg:text-2xl font-bold mb-1">
               Quick Delivery to{' '}
-              <span className="text-emerald-500">Your Home</span>
+              <span className="text-primary">Your Home</span>
             </h2>
             <p className="text-sm font-sans leading-6">
               There are many products you will find our shop, Choose your daily
@@ -22,7 +22,7 @@ const CardTwo = () => {
               special discount.
             </p>
             <Link href="#downloadApp">
-              <a className="lg:w-1/4 text-xs font-serif font-medium inline-block mt-5 px-8 py-3 bg-emerald-500 text-center text-white rounded-full hover:text-white hover:bg-emerald-600">
+              <a className="lg:w-1/4 text-xs font-serif font-medium inline-block mt-5 px-8 py-3 bg-primary text-center text-white rounded-full hover:text-white hover:bg-emerald-600">
                 Download App
               </a>
             </Link>

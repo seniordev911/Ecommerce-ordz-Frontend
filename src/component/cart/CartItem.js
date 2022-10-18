@@ -40,7 +40,7 @@ const CartItem = ({ item }) => {
 
         <div className="flex items-center justify-between">
           <div className="h-8 w-22 md:w-24 gap-2 lg:w-24 flex flex-wrap items-center justify-evenly   text-gray-600 rounded-md">
-            <button className="bg-emerald-50 p-1 rounded-md text-emerald-500"
+            <button className="bg-emerald-50 p-1 rounded-md text-primary"
               onClick={() => updateItemQuantity(item.id, item.quantity - 1)}
             >
               <span className="text-dark text-base">

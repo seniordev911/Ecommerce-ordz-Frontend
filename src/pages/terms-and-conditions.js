@@ -145,7 +145,7 @@ const TermAndConditions = () => {
                 <p>
                   Please read{' '}
                   <Link href="/privacy-policy">
-                    <a className="text-emerald-500">Privacy Policy</a>
+                    <a className="text-primary">Privacy Policy</a>
                   </Link>{' '}
                 </p>
               </div>

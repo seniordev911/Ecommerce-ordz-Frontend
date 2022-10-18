@@ -37,7 +37,7 @@ const NavBarTop = () => {
               We are available 24/7, Need help? Call Us:{' '}
               <a
                 href="tel:+012345609"
-                className="font-bold text-emerald-500 ml-1"
+                className="font-bold text-primary ml-1"
               >
                 +01234560352
               </a>

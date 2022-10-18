@@ -63,7 +63,7 @@ const Navbar = () => {
        
          <button
           onClick={toggleCartDrawer}
-          className="h-12 w-12 rounded-xl bg-emerald-500  mr-5 relative whitespace-nowrap inline-flex items-center justify-center text-gray-50 text-lg"
+          className="h-12 w-12 rounded-xl bg-primary  mr-5 relative whitespace-nowrap inline-flex items-center justify-center text-gray-50 text-lg"
         >
           <span className="absolute z-10 top-0 right-0 inline-flex items-center justify-center p-1 h-5 w-5 text-xs font-bold leading-none text-red-100 transform translate-x-1/2 bg-red-500 rounded-full">
             {totalItems}
@@ -72,7 +72,7 @@ const Navbar = () => {
         </button>
       </div>
      
-      <div className="bg-white sm:bg-emerald-500 sticky top-0 z-20">
+      <div className="bg-white sm:bg-primary sticky top-0 z-20">
         <div className="max-w-screen-2xl mx-auto px-3 sm:px-10">
           <div className="top-bar h-16 lg:h-auto flex items-center justify-between py-4 mx-auto">
             <Link href="/">

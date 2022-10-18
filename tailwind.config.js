@@ -21,7 +21,11 @@ module.exports = {
       serif: ['Inter', 'sans-serif'],
       DejaVu: ['DejaVu Sans', 'Arial', 'sans-serif'],
     },
-    extend: {
+    extend: {colors: {
+      transparent: 'transparent',
+      current: 'currentColor',
+      'primary':'#1346AF',
+    },
       height: {
         header: '560px',
       },

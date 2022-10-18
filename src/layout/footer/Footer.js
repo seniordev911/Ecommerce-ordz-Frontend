@@ -29,28 +29,28 @@ const Footer = () => {
             <ul className="text-sm flex flex-col space-y-3">
               <li className="flex items-baseline">
                 <Link href="/about-us">
-                  <a className="text-gray-600 inline-block w-full hover:text-emerald-500">
+                  <a className="text-gray-600 inline-block w-full hover:text-primary">
                     About Us
                   </a>
                 </Link>
               </li>
               <li className="flex items-baseline">
                 <Link href="/contact-us">
-                  <a className="text-gray-600 inline-block w-full hover:text-emerald-500">
+                  <a className="text-gray-600 inline-block w-full hover:text-primary">
                     Contact us
                   </a>
                 </Link>
               </li>
               <li className="flex items-baseline">
                 <Link href="#">
-                  <a className="text-gray-600 inline-block w-full hover:text-emerald-500">
+                  <a className="text-gray-600 inline-block w-full hover:text-primary">
                     Careers
                   </a>
                 </Link>
               </li>
               <li className="flex items-baseline">
                 <Link href="#">
-                  <a className="text-gray-600 inline-block w-full hover:text-emerald-500">
+                  <a className="text-gray-600 inline-block w-full hover:text-primary">
                     Latest news
                   </a>
                 </Link>
@@ -64,7 +64,7 @@ const Footer = () => {
             <ul className="text-sm lg:text-15px flex flex-col space-y-3">
               <li className="flex items-baseline">
                 <Link href="/search?Category=fish--meat">
-                  <a className="text-gray-600 inline-block w-full hover:text-emerald-500">
+                  <a className="text-gray-600 inline-block w-full hover:text-primary">
                     Fish & Meat
                   </a>
                 </Link>
@@ -72,21 +72,21 @@ const Footer = () => {
 
               <li className="flex items-baseline">
                 <Link href="/search?Category=drinks">
-                  <a className="text-gray-600 inline-block w-full hover:text-emerald-500">
+                  <a className="text-gray-600 inline-block w-full hover:text-primary">
                     Soft Drinks
                   </a>
                 </Link>
               </li>
               <li className="flex items-baseline">
                 <Link href="search?Category=baby-care">
-                  <a className="text-gray-600 inline-block w-full hover:text-emerald-500">
+                  <a className="text-gray-600 inline-block w-full hover:text-primary">
                     Baby Care
                   </a>
                 </Link>
               </li>
               <li className="flex items-baseline">
                 <Link href="search?Category=beauty--health">
-                  <a className="text-gray-600 inline-block w-full hover:text-emerald-500">
+                  <a className="text-gray-600 inline-block w-full hover:text-primary">
                     Beauty & Health
                   </a>
                 </Link>
@@ -100,21 +100,21 @@ const Footer = () => {
             <ul className="text-sm lg:text-15px flex flex-col space-y-3">
               <li className="flex items-baseline">
                 <Link href={`${userInfo?.email ? '/user/dashboard' : '#'}`}>
-                  <a className="text-gray-600 inline-block w-full hover:text-emerald-500">
+                  <a className="text-gray-600 inline-block w-full hover:text-primary">
                     Dashboard
                   </a>
                 </Link>
               </li>
               <li className="flex items-baseline">
                 <Link href={`${userInfo?.email ? '/user/my-orders' : '#'}`}>
-                  <a className="text-gray-600 inline-block w-full hover:text-emerald-500">
+                  <a className="text-gray-600 inline-block w-full hover:text-primary">
                     My Orders
                   </a>
                 </Link>
               </li>
               <li className="flex items-baseline">
                 <Link href={`${userInfo?.email ? '/user/dashboard' : '#'}`}>
-                  <a className="text-gray-600 inline-block w-full hover:text-emerald-500">
+                  <a className="text-gray-600 inline-block w-full hover:text-primary">
                     Recent Orders
                   </a>
                 </Link>
@@ -123,7 +123,7 @@ const Footer = () => {
                 <Link
                   href={`${userInfo?.email ? '/user/update-profile' : '#'}`}
                 >
-                  <a className="text-gray-600 inline-block w-full hover:text-emerald-500">
+                  <a className="text-gray-600 inline-block w-full hover:text-primary">
                     Updated Profile
                   </a>
                 </Link>
@@ -229,7 +229,7 @@ const Footer = () => {
               <p className="text-base leading-7 font-medium block">
                 Call Us Today!
               </p>
-              <h5 className="text-2xl font-bold text-emerald-500 leading-7">+012345-67900</h5>
+              <h5 className="text-2xl font-bold text-primary leading-7">+012345-67900</h5>
             </div>
             <div className="col-span-1 hidden lg:block md:block">
               <ul className="lg:text-right">
@@ -255,7 +255,7 @@ const Footer = () => {
             <a
               target="_blank"
               rel="noopener noreferrer"
-              className="text-emerald-500"
+              className="text-primary"
             >
 Ordrz            </a>
           </Link>

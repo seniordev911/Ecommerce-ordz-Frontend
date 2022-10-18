@@ -66,7 +66,7 @@ const ProductCard = ({ product }) => {
                     item.id === product._id && (
                       <div
                         key={item.id}
-                        className="h-9 w-auto flex flex-wrap items-center justify-evenly py-1 px-2 bg-emerald-500 text-white rounded"
+                        className="h-9 w-auto flex flex-wrap items-center justify-evenly py-1 px-2 bg-primary text-white rounded"
                       >
                         <button
                           onClick={() =>
@@ -99,7 +99,7 @@ const ProductCard = ({ product }) => {
                 onClick={() => handleAddItem(product)}
                 disabled={product.quantity < 1}
                 aria-label="cart"
-                className="h-9 w-9 flex items-center justify-center border border-gray-200 rounded text-emerald-500 hover:border-emerald-500 hover:bg-emerald-500 hover:text-white transition-all"
+                className="h-9 w-9 flex items-center justify-center border border-gray-200 rounded text-primary hover:border-primary hover:bg-primary hover:text-white transition-all"
               >
                 {' '}
                 <span className="text-xl">
