@@ -108,7 +108,6 @@ const Navbar = () => {
                         placeholder="Search by items name"
                       />
                     </label>
-                  
                   </form>
                 </div>
               </div>
