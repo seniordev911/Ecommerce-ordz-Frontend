@@ -20,7 +20,7 @@ const Common = ({ setModalOpen }) => {
 
   return (
     <>
-      <div className="overflow-hidden bg-white mx-auto">
+      <div className="overflow bg-white mx-auto">
         {showResetPassword ? (
           <ResetPassword
             setShowResetPassword={setShowResetPassword}

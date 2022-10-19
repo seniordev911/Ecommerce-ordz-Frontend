@@ -24,7 +24,7 @@ const MainModal = ({ modalOpen, setModalOpen, children }) => {
               leaveFrom="opacity-100 scale-100"
               leaveTo="opacity-0 "
             >
-              <Dialog.Overlay className="fixed inset-0 bg-black opacity-60" />
+              <Dialog.Overlay className="fixed z-50 inset-0 bg-black opacity-60" />
             </Transition.Child>
 
             {/* This element is to trick the browser into centering the modal contents. */}

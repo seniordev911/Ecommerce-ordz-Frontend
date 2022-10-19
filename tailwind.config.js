@@ -28,6 +28,7 @@ module.exports = {
     },
       height: {
         header: '560px',
+        vh80 : '80vh'
       },
       backgroundImage: {
         'page-header': "url('/page-header-bg.jpg')",
