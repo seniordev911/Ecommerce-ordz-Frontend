@@ -21,7 +21,7 @@ const Banner = () => {
           </p>
         </div>
         <Link href="/search?Category=organic-food">
-          <a className="text-sm font-serif font-medium px-6 py-2 bg-primary text-center rounded-full text-white hover:bg-emerald-700">
+          <a className="text-md font-serif font-medium px-6 py-2 bg-primary text-center rounded-full text-white hover:bg-emerald-700">
             Shop Now
           </a>
         </Link>

@@ -27,7 +27,7 @@ const Footer = () => {
             <h3 className="text-md lg:leading-7 font-medium mb-4 sm:mb-5 lg:mb-6 pb-0.5">
               Company
             </h3>
-            <ul className="text-sm flex flex-col space-y-3">
+            <ul className="text-md flex flex-col space-y-3">
               <li className="flex items-baseline">
                 <Link href="/about-us">
                   <a className="text-gray-600 inline-block w-full hover:text-primary">
@@ -62,7 +62,7 @@ const Footer = () => {
             <h3 className="text-md lg:leading-7 font-medium mb-4 sm:mb-5 lg:mb-6 pb-0.5">
               Top Category
             </h3>
-            <ul className="text-sm lg:text-15px flex flex-col space-y-3">
+            <ul className="text-md lg:text-15px flex flex-col space-y-3">
               <li className="flex items-baseline">
                 <Link href="/search?Category=fish--meat">
                   <a className="text-gray-600 inline-block w-full hover:text-primary">
@@ -98,7 +98,7 @@ const Footer = () => {
             <h3 className="text-md lg:leading-7 font-medium mb-4 sm:mb-5 lg:mb-6 pb-0.5">
               My Account
             </h3>
-            <ul className="text-sm lg:text-15px flex flex-col space-y-3">
+            <ul className="text-md lg:text-15px flex flex-col space-y-3">
               <li className="flex items-baseline">
                 <Link href={`${userInfo?.email ? '/user/dashboard' : '#'}`}>
                   <a className="text-gray-600 inline-block w-full hover:text-primary">
@@ -142,7 +142,7 @@ const Footer = () => {
                 />
               </a>
             </Link>
-            <p className="leading-7 font-sans text-sm text-gray-600 mt-3">
+            <p className="leading-7 font-sans text-md text-gray-600 mt-3">
               <span>
               Ordrz
 Sharjah
@@ -164,7 +164,7 @@ United Arab Emirates
               <span className="text-base leading-7 font-medium block mb-2 pb-0.5">
                 Follow Us
               </span>
-              <ul className="text-sm flex">
+              <ul className="text-md flex">
                 <li className="flex items-center mr-3 transition ease-in-out duration-500">
                   <Link href="https://www.facebook.com">
                     <a
@@ -251,7 +251,7 @@ United Arab Emirates
       </div>
 
       <div className="mx-auto max-w-screen-2xl px-3 sm:px-10 flex justify-center py-4">
-        <p className="text-sm text-gray-500 leading-6">
+        <p className="text-md text-gray-500 leading-6">
           Copyright 2022 @{' '}
           <Link href="#">
             <a

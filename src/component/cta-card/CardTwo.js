@@ -15,7 +15,7 @@ const CardTwo = () => {
               Quick Delivery to{' '}
               <span className="text-primary">Your Home</span>
             </h2>
-            <p className="text-sm font-sans leading-6">
+            <p className="text-md font-sans leading-6">
               There are many products you will find our shop, Choose your daily
               necessary product from our Ordrz shop and get some special
               offer. See Our latest discounted products from here and get a

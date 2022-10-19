@@ -138,7 +138,7 @@ const AboutUs = () => {
                   <h5 className="text-lg font-semibold font-serif">
                     Niamh Shea
                   </h5>
-                  <span className="opacity-75 text-sm">
+                  <span className="opacity-75 text-md">
                     Co-founder & Executive
                   </span>
                 </div>
@@ -155,7 +155,7 @@ const AboutUs = () => {
                   <h5 className="text-lg font-semibold font-serif">
                     Orla Dwyer
                   </h5>
-                  <span className="opacity-75 text-sm">Chief Executive</span>
+                  <span className="opacity-75 text-md">Chief Executive</span>
                 </div>
               </div>
               <div className="max-w-sm">
@@ -170,7 +170,7 @@ const AboutUs = () => {
                   <h5 className="text-lg font-semibold font-serif">
                     Danien James
                   </h5>
-                  <span className="opacity-75 text-sm">
+                  <span className="opacity-75 text-md">
                     Co-founder, Chairman
                   </span>
                 </div>
@@ -187,7 +187,7 @@ const AboutUs = () => {
                   <h5 className="text-lg font-semibold font-serif">
                     Dara Frazier
                   </h5>
-                  <span className="opacity-75 text-sm">
+                  <span className="opacity-75 text-md">
                     Chief Strategy Officer
                   </span>
                 </div>
@@ -204,7 +204,7 @@ const AboutUs = () => {
                   <h5 className="text-lg font-semibold font-serif">
                     Glenda Arvidson
                   </h5>
-                  <span className="opacity-75 text-sm">HR Officer</span>
+                  <span className="opacity-75 text-md">HR Officer</span>
                 </div>
               </div>
               <div className="max-w-sm">
@@ -219,7 +219,7 @@ const AboutUs = () => {
                   <h5 className="text-lg font-semibold font-serif">
                     Melvin Davis
                   </h5>
-                  <span className="opacity-75 text-sm">Lead Developer</span>
+                  <span className="opacity-75 text-md">Lead Developer</span>
                 </div>
               </div>
             </div>

@@ -72,7 +72,7 @@ const ForgetPassword = () => {
             <h2 className="text-2xl font-bold font-serif">
               {showLogin ? 'Login' : 'Forget Password'}
             </h2>
-            <p className="text-sm md:text-base text-gray-500 mt-2 mb-8 sm:mb-10">
+            <p className="text-md md:text-base text-gray-500 mt-2 mb-8 sm:mb-10">
               {showLogin
                 ? 'Login with your email and new password'
                 : 'Reset Your Password'}
@@ -153,7 +153,7 @@ const ForgetPassword = () => {
               <button
                 disabled={loading}
                 type="submit"
-                className="w-full text-center py-3 rounded bg-primary font-medium text-sm text-white hover:bg-emerald-600 transition-all focus:outline-none my-1"
+                className="w-full text-center py-3 rounded bg-primary font-medium text-md text-white hover:bg-emerald-600 transition-all focus:outline-none my-1"
               >
                 {showLogin ? 'Login' : 'Reset Password'}
               </button>

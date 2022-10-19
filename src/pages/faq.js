@@ -29,7 +29,7 @@ const Faq = () => {
                         } w-5 h-5 text-gray-500`}
                       />
                     </Disclosure.Button>
-                    <Disclosure.Panel className="px-4 pt-3 pb-8 text-sm leading-7 text-gray-500">
+                    <Disclosure.Panel className="px-4 pt-3 pb-8 text-md leading-7 text-gray-500">
                       Yes. You can cancel your subscription anytime. Your
                       subscription will continue to be active until the end of
                       your current term (month or year) but it will not
@@ -52,7 +52,7 @@ const Faq = () => {
                         } w-5 h-5 text-gray-500`}
                       />
                     </Disclosure.Button>
-                    <Disclosure.Panel className="px-4 pt-3 pb-8 text-sm leading-7 text-gray-500">
+                    <Disclosure.Panel className="px-4 pt-3 pb-8 text-md leading-7 text-gray-500">
                       Distinctively initiate error-free channels with highly
                       efficient ROI. Intrinsicly envisioneer world-class data
                       via best-of-breed best practices. Efficiently enable
@@ -76,7 +76,7 @@ const Faq = () => {
                         } w-5 h-5 text-gray-500`}
                       />
                     </Disclosure.Button>
-                    <Disclosure.Panel className="px-4 pt-3 pb-8 text-sm leading-7 text-gray-500">
+                    <Disclosure.Panel className="px-4 pt-3 pb-8 text-md leading-7 text-gray-500">
                       Holisticly engage sticky niche markets before
                       collaborative collaboration and idea-sharing.
                       Phosfluorescently facilitate parallel applications with
@@ -99,7 +99,7 @@ const Faq = () => {
                         } w-5 h-5 text-gray-500`}
                       />
                     </Disclosure.Button>
-                    <Disclosure.Panel className="px-4 pt-3 pb-8 text-sm leading-7 text-gray-500">
+                    <Disclosure.Panel className="px-4 pt-3 pb-8 text-md leading-7 text-gray-500">
                       Continually impact seamless imperatives for best-of-breed
                       best practices. Phosfluorescently facilitate parallel
                       applications with unique imperatives. Proactively
@@ -121,7 +121,7 @@ const Faq = () => {
                         } w-5 h-5 text-gray-500`}
                       />
                     </Disclosure.Button>
-                    <Disclosure.Panel className="px-4 pt-3 pb-8 text-sm leading-7 text-gray-500">
+                    <Disclosure.Panel className="px-4 pt-3 pb-8 text-md leading-7 text-gray-500">
                       Continually impact seamless imperatives for best-of-breed
                       best practices. Phosfluorescently facilitate parallel
                       applications with unique imperatives. Proactively
@@ -145,7 +145,7 @@ const Faq = () => {
                         } w-5 h-5 text-gray-500`}
                       />
                     </Disclosure.Button>
-                    <Disclosure.Panel className="px-4 pt-3 pb-8 text-sm leading-7 text-gray-500">
+                    <Disclosure.Panel className="px-4 pt-3 pb-8 text-md leading-7 text-gray-500">
                       Continually impact seamless imperatives for best-of-breed
                       best practices. Phosfluorescently facilitate parallel
                       applications with unique imperatives. Proactively
@@ -167,7 +167,7 @@ const Faq = () => {
                         } w-5 h-5 text-gray-500`}
                       />
                     </Disclosure.Button>
-                    <Disclosure.Panel className="px-4 pt-3 pb-8 text-sm leading-7 text-gray-500">
+                    <Disclosure.Panel className="px-4 pt-3 pb-8 text-md leading-7 text-gray-500">
                       Yes. You can cancel your subscription anytime. Your
                       subscription will continue to be active until the end of
                       your current term (month or year) but it will not
@@ -193,7 +193,7 @@ const Faq = () => {
                         } w-5 h-5 text-gray-500`}
                       />
                     </Disclosure.Button>
-                    <Disclosure.Panel className="px-4 pt-3 pb-8 text-sm leading-7 text-gray-500">
+                    <Disclosure.Panel className="px-4 pt-3 pb-8 text-md leading-7 text-gray-500">
                       Distinctively initiate error-free channels with highly
                       efficient ROI. Intrinsicly envisioneer world-class data
                       via best-of-breed best practices. Efficiently enable

@@ -12,7 +12,7 @@ const InputShipping = ({ register, value, time, cost, handleShippingCost }) => {
                 <FiTruck />
               </span>
               <div>
-                <h6 className="font-serif font-medium text-sm text-gray-600">
+                <h6 className="font-serif font-medium text-md text-gray-600">
                   {value}
                 </h6>
                 <p className="text-xs text-gray-500 font-medium">

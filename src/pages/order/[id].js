@@ -56,7 +56,7 @@ const Order = ({ params }) => {
                     loading ? (
                       'Loading...'
                     ) : (
-                      <button className="mb-3 sm:mb-0 md:mb-0 lg:mb-0 flex items-center justify-center bg-primary hover:bg-emerald-600 text-white transition-all font-serif text-sm font-semibold h-10 py-2 px-5 rounded-md">
+                      <button className="mb-3 sm:mb-0 md:mb-0 lg:mb-0 flex items-center justify-center bg-primary hover:bg-emerald-600 text-white transition-all font-serif text-md font-semibold h-10 py-2 px-5 rounded-md">
                         Download Invoice{' '}
                         <span className="ml-2 text-base">
                           <IoCloudDownloadOutline />
@@ -68,7 +68,7 @@ const Order = ({ params }) => {
 
                 <ReactToPrint
                   trigger={() => (
-                    <button className="mb-3 sm:mb-0 md:mb-0 lg:mb-0 flex items-center justify-center bg-primary hover:bg-emerald-600 text-white transition-all font-serif text-sm font-semibold h-10 py-2 px-5 rounded-md">
+                    <button className="mb-3 sm:mb-0 md:mb-0 lg:mb-0 flex items-center justify-center bg-primary hover:bg-emerald-600 text-white transition-all font-serif text-md font-semibold h-10 py-2 px-5 rounded-md">
                       Print Invoice{' '}
                       <span className="ml-2">
                         <IoPrintOutline />

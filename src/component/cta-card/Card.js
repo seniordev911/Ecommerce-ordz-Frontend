@@ -31,7 +31,7 @@ const Card = () => {
                       {item.subTitle}
                     </span>
                   </h2>
-                  <p className="text-sm font-sans text-gray-50">Weekend discount offer</p>
+                  <p className="text-md font-sans text-gray-50">Weekend discount offer</p>
                   <button className="hidden sm:block lg:block text-xs mx-auto leading-6 font-serif font-medium mt-4 px-4 py-1 bg-green-500 text-center rounded-full text-white hover:bg-emerald-600">
                     Shop Now
                   </button>

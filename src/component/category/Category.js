@@ -84,7 +84,7 @@ const Category = () => {
                     className="flex-shrink-0 h-4 w-4"
                     aria-hidden="true"
                   />
-                  <p className="inline-flex items-center justify-between ml-2 text-sm font-medium w-full hover:text-emerald-600">
+                  <p className="inline-flex items-center justify-between ml-2 text-md font-medium w-full hover:text-emerald-600">
                     {item.title}
                   </p>
                 </a>

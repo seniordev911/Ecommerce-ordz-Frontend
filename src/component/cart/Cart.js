@@ -30,7 +30,7 @@ const Cart = () => {
   const checkoutClass = (
     <button
       onClick={closeCartDrawer}
-      className="w-full py-3 px-3 rounded-lg bg-primary hover:bg-emerald-600 flex items-center justify-between bg-heading text-sm sm:text-base text-white focus:outline-none transition duration-300"
+      className="w-full py-3 px-3 rounded-lg bg-primary hover:bg-emerald-600 flex items-center justify-between bg-heading text-md sm:text-base text-white focus:outline-none transition duration-300"
     >
       <span className="align-middle font-medium font-serif">
         Proceed To Checkout
@@ -75,7 +75,7 @@ const Cart = () => {
                 <h3 className="font-serif font-semibold text-gray-700 text-lg pt-5">
                   Your cart is empty
                 </h3>
-                <p className="px-12 text-center text-sm text-gray-500 pt-2">
+                <p className="px-12 text-center text-md text-gray-500 pt-2">
                   No items added in your cart. Please add product to your cart
                   list.
                 </p>

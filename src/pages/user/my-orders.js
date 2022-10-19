@@ -128,7 +128,7 @@ const MyOrders = () => {
                           {data?.orders?.map((order) => (
                             <tr key={order._id}>
                               <OrderHistory order={order} />
-                              <td className="px-5 py-3 whitespace-nowrap text-right text-sm">
+                              <td className="px-5 py-3 whitespace-nowrap text-right text-md">
                                 <Link href={`/order/${order._id}`}>
                                   <a className="px-3 py-1 bg-emerald-100 text-xs text-emerald-600 hover:bg-primary hover:text-white transition-all font-semibold rounded-full">
                                     Details

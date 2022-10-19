@@ -48,15 +48,15 @@ const Search = ({ products }) => {
                 </div>
               ) : (
                 <div className="flex justify-between my-3 bg-orange-100 border border-gray-100 rounded p-3">
-                  <h6 className="text-sm font-serif">
+                  <h6 className="text-md font-serif">
                     Total{' '}
                     <span className="font-bold">{productData.length}</span>{' '}
                     items Found
                   </h6>
-                  <span className="text-sm font-serif">
+                  <span className="text-md font-serif">
                     <select
                       onChange={(e) => setSortedField(e.target.value)}
-                      className="py-0 text-sm font-serif font-medium block w-full rounded border-0 bg-white pr-10 cursor-pointer focus:ring-0"
+                      className="py-0 text-md font-serif font-medium block w-full rounded border-0 bg-white pr-10 cursor-pointer focus:ring-0"
                     >
                       <option className="px-3" value="All" defaultValue hidden>
                         Sort By Price
@@ -84,7 +84,7 @@ const Search = ({ products }) => {
                   {productData.length > visibleProduct && (
                     <button
                       onClick={() => setVisibleProduct((pre) => pre + 10)}
-                      className="w-auto mx-auto md:text-sm leading-5 flex items-center transition ease-in-out duration-300 font-medium text-center justify-center border-0 border-transparent rounded-md focus-visible:outline-none focus:outline-none bg-indigo-100 text-gray-700 px-5 md:px-6 lg:px-8 py-2 md:py-3 lg:py-3 hover:text-white hover:bg-emerald-600 h-12 mt-6 text-sm lg:text-sm"
+                      className="w-auto mx-auto md:text-md leading-5 flex items-center transition ease-in-out duration-300 font-medium text-center justify-center border-0 border-transparent rounded-md focus-visible:outline-none focus:outline-none bg-indigo-100 text-gray-700 px-5 md:px-6 lg:px-8 py-2 md:py-3 lg:py-3 hover:text-white hover:bg-emerald-600 h-12 mt-6 text-md lg:text-md"
                     >
                       Load More
                     </button>

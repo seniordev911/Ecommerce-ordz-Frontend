@@ -13,7 +13,7 @@ const Register = ({ setShowResetPassword, setModalOpen }) => {
     <>
       <div className="text-center mb-6">
         <h2 className="text-3xl font-bold font-serif">Signing Up</h2>
-        <p className="text-sm md:text-base text-gray-500 mt-2 mb-8 sm:mb-10">
+        <p className="text-md md:text-base text-gray-500 mt-2 mb-8 sm:mb-10">
           Create an account with email
         </p>
       </div>
@@ -64,7 +64,7 @@ const Register = ({ setShowResetPassword, setModalOpen }) => {
               <button
                 type="button"
                 onClick={() => setShowResetPassword(true)}
-                className="text-end text-sm text-heading ps-3 underline hover:no-underline focus:outline-none"
+                className="text-end text-md text-heading ps-3 underline hover:no-underline focus:outline-none"
               >
                 Forgot password?
               </button>

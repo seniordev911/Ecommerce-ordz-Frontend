@@ -9,7 +9,7 @@ const InputPayment = ({ register, Icon, name, value, setShowCard }) => {
             <span className="text-xl mr-3 text-gray-400">
               <Icon />
             </span>
-            <h6 className="font-serif font-medium text-sm text-gray-600">
+            <h6 className="font-serif font-medium text-md text-gray-600">
               {name}
             </h6>
           </div>

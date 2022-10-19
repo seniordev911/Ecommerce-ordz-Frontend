@@ -53,16 +53,16 @@ const ProductScreen = ({ product, relatedProduct }) => {
             <div className="mx-auto px-3 lg:px-10 max-w-screen-2xl">
               <div className="flex items-center pb-4">
                 <ol className="flex items-center w-full overflow-hidden font-serif">
-                  <li className="text-sm pr-1 transition duration-200 ease-in cursor-pointer hover:text-primary font-semibold">
+                  <li className="text-md pr-1 transition duration-200 ease-in cursor-pointer hover:text-primary font-semibold">
                     <Link href="/">
                       <a>Home</a>
                     </Link>
                   </li>
-                  <li className="text-sm mt-[1px]">
+                  <li className="text-md mt-[1px]">
                     {' '}
                     <FiChevronRight />{' '}
                   </li>
-                  <li className="text-sm pl-1 transition duration-200 ease-in cursor-pointer hover:text-primary font-semibold ">
+                  <li className="text-md pl-1 transition duration-200 ease-in cursor-pointer hover:text-primary font-semibold ">
                     <Link
                       href={`/search?category=${product.children
                         .toLowerCase()
@@ -73,11 +73,11 @@ const ProductScreen = ({ product, relatedProduct }) => {
                       <a>{product.children}</a>
                     </Link>
                   </li>
-                  <li className="text-sm mt-[1px]">
+                  <li className="text-md mt-[1px]">
                     {' '}
                     <FiChevronRight />{' '}
                   </li>
-                  <li className="text-sm px-1 transition duration-200 ease-in ">
+                  <li className="text-md px-1 transition duration-200 ease-in ">
                     {product.title}
                   </li>
                 </ol>
@@ -102,7 +102,7 @@ const ProductScreen = ({ product, relatedProduct }) => {
                           <h1 className="leading-7 text-lg md:text-xl lg:text-2xl mb-1 font-semibold font-serif text-gray-800">
                             {product.title}
                           </h1>
-                          <p className="uppercase font-serif font-medium text-gray-500 text-sm">
+                          <p className="uppercase font-serif font-medium text-gray-500 text-md">
                             SKU :{' '}
                             <span className="font-bold text-gray-600">
                               {product.sku
@@ -116,7 +116,7 @@ const ProductScreen = ({ product, relatedProduct }) => {
                           <Stock product={product} />
                         </div>
                         <div>
-                          <p className="text-sm leading-6 text-gray-500 md:leading-7">
+                          <p className="text-md leading-6 text-gray-500 md:leading-7">
                             {product.description}
                           </p>
 
@@ -151,7 +151,7 @@ const ProductScreen = ({ product, relatedProduct }) => {
                               <button
                                 onClick={() => handleAddItem(product)}
                                 disabled={product.quantity < 1}
-                                className="text-sm leading-4 inline-flex items-center cursor-pointer transition ease-in-out duration-300 font-semibold font-serif text-center justify-center border-0 border-transparent rounded-md focus-visible:outline-none focus:outline-none text-white px-4 ml-4 md:px-6 lg:px-8 py-4 md:py-3.5 lg:py-4 hover:text-white bg-primary hover:bg-emerald-600 w-full h-12"
+                                className="text-md leading-4 inline-flex items-center cursor-pointer transition ease-in-out duration-300 font-semibold font-serif text-center justify-center border-0 border-transparent rounded-md focus-visible:outline-none focus:outline-none text-white px-4 ml-4 md:px-6 lg:px-8 py-4 md:py-3.5 lg:py-4 hover:text-white bg-primary hover:bg-emerald-600 w-full h-12"
                               >
                                 Add To Cart
                               </button>
@@ -160,13 +160,13 @@ const ProductScreen = ({ product, relatedProduct }) => {
 
                           {/* <button
                       onClick={() => handleAddItem(product)}
-                      className="leading-4 inline-flex items-center cursor-pointer transition ease-in-out duration-300 font-semibold text-center justify-center border-0 border-transparent rounded-md placeholder-white focus-visible:outline-none focus:outline-none bg-primary text-white px-5 md:px-6 lg:px-8 py-3 md:py-3.5 lg:py-3 mt-6 hover:text-white hover:bg-emerald-600 h-12 text-sm lg:text-base w-full sm:w-auto"
+                      className="leading-4 inline-flex items-center cursor-pointer transition ease-in-out duration-300 font-semibold text-center justify-center border-0 border-transparent rounded-md placeholder-white focus-visible:outline-none focus:outline-none bg-primary text-white px-5 md:px-6 lg:px-8 py-3 md:py-3.5 lg:py-3 mt-6 hover:text-white hover:bg-emerald-600 h-12 text-md lg:text-base w-full sm:w-auto"
                     >
                       Add to Cart
                     </button> */}
 
                           <div className="flex flex-col mt-4">
-                            <span className="font-serif font-semibold py-1 text-sm d-block">
+                            <span className="font-serif font-semibold py-1 text-md d-block">
                               <span className="text-gray-700">Category:</span>{' '}
                               <span className="text-gray-500">
                                 {product.children}
@@ -180,7 +180,7 @@ const ProductScreen = ({ product, relatedProduct }) => {
                             <h3 className="text-base font-semibold mb-1 font-serif">
                               Share your social network
                             </h3>
-                            <p className="font-sans text-sm text-gray-500">
+                            <p className="font-sans text-md text-gray-500">
                               For get lots of traffic from social network share
                               this product
                             </p>

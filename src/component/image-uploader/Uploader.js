@@ -78,7 +78,7 @@ const Uploader = ({ setImageUrl, imageUrl }) => {
         <span className="mx-auto flex justify-center">
           <FiUploadCloud className="text-3xl text-primary" />
         </span>
-        <p className="text-sm mt-2">Drag your image here</p>
+        <p className="text-md mt-2">Drag your image here</p>
         <em className="text-xs text-gray-400">
           (Only *.jpeg and *.png images will be accepted)
         </em>
