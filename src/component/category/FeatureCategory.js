@@ -44,7 +44,7 @@ const FeatureCategory = () => {
                     />
                   </div>
                   <div className="">
-                    <h3 className="text-md text-gray-600 font-serif font-medium leading-tight text-center ">
+                    <h3 className="text-base text-gray-600 font-serif font-medium leading-tight text-center ">
                       {category.parent}
                     </h3>
                     {/* <ul className="pt-1 mt-1">

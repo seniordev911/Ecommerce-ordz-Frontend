@@ -67,19 +67,19 @@ const Coupon = ({ couponInHome }) => {
                 {dayjs().isAfter(dayjs(coupon.endTime)) ? (
                   <span className="inline-block mb-2">
                     <div className="flex items-center font-semibold">
-                      <span className="flex items-center justify-center bg-red-500 text-white text-md font-serif font-semibold mx-1 px-2 py-1 rounded">
+                      <span className="flex items-center justify-center bg-red-500 text-white text-base font-serif font-semibold mx-1 px-2 py-1 rounded">
                         00
                       </span>
                       :
-                      <span className="flex items-center justify-center bg-red-500 text-white text-md font-serif font-semibold mx-1 px-2 py-1 rounded">
+                      <span className="flex items-center justify-center bg-red-500 text-white text-base font-serif font-semibold mx-1 px-2 py-1 rounded">
                         00
                       </span>
                       :
-                      <span className="flex items-center justify-center bg-red-500 text-white text-md font-serif font-semibold mx-1 px-2 py-1 rounded">
+                      <span className="flex items-center justify-center bg-red-500 text-white text-base font-serif font-semibold mx-1 px-2 py-1 rounded">
                         00
                       </span>
                       :
-                      <span className="flex items-center justify-center bg-red-500 text-white text-md font-serif font-semibold mx-1 px-2 py-1 rounded">
+                      <span className="flex items-center justify-center bg-red-500 text-white text-base font-serif font-semibold mx-1 px-2 py-1 rounded">
                         00
                       </span>
                     </div>
@@ -107,11 +107,11 @@ const Coupon = ({ couponInHome }) => {
                       >
                         <button className="block w-full">
                           {copied && coupon.couponCode === copiedCode ? (
-                            <span className="text-emerald-600 text-md leading-7 font-semibold">
+                            <span className="text-emerald-600 text-base leading-7 font-semibold">
                               Copied!
                             </span>
                           ) : (
-                            <span className="uppercase font-serif font-semibold text-md leading-7 text-emerald-600">
+                            <span className="uppercase font-serif font-semibold text-base leading-7 text-emerald-600">
                               {coupon.couponCode}{' '}
                             </span>
                           )}
@@ -148,19 +148,19 @@ const Coupon = ({ couponInHome }) => {
                 {dayjs().isAfter(dayjs(coupon.endTime)) ? (
                   <span className="inline-block mb-2">
                     <div className="flex items-center font-semibold">
-                      <span className="flex items-center justify-center bg-red-100 text-md font-serif font-semibold px-2 py-1 rounded mx-1">
+                      <span className="flex items-center justify-center bg-red-100 text-base font-serif font-semibold px-2 py-1 rounded mx-1">
                         00
                       </span>
                       :
-                      <span className="flex items-center justify-center bg-red-100 text-md font-serif font-semibold px-2 py-1 rounded mx-1">
+                      <span className="flex items-center justify-center bg-red-100 text-base font-serif font-semibold px-2 py-1 rounded mx-1">
                         00
                       </span>
                       :
-                      <span className="flex items-center justify-center bg-red-100 text-md font-serif font-semibold px-2 py-1 rounded mx-1">
+                      <span className="flex items-center justify-center bg-red-100 text-base font-serif font-semibold px-2 py-1 rounded mx-1">
                         00
                       </span>
                       :
-                      <span className="flex items-center justify-center bg-red-100 text-md font-serif font-semibold px-2 py-1 rounded mx-1">
+                      <span className="flex items-center justify-center bg-red-100 text-base font-serif font-semibold px-2 py-1 rounded mx-1">
                         00
                       </span>
                     </div>

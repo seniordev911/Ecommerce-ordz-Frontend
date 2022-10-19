@@ -16,7 +16,7 @@ const Card = () => {
         <span className="text-xl text-gray-400 items-start mr-4">
           <FiTruck />
         </span>
-        <p className="font-sans leading-5 text-md text-gray-500">
+        <p className="font-sans leading-5 text-base text-gray-500">
           Free shipping apply to all orders over shipping{' '}
           <span className="font-semibold">د.إ100</span>100د.إ
         </p>
@@ -25,7 +25,7 @@ const Card = () => {
         <span className="text-xl text-gray-400 items-start mr-4">
           <FiHome />
         </span>
-        <p className="font-sans leading-5 text-md text-gray-500">
+        <p className="font-sans leading-5 text-base text-gray-500">
           Home Delivery within <span className="font-semibold">1 Hour</span>
         </p>
       </li>
@@ -33,7 +33,7 @@ const Card = () => {
         <span className="text-xl text-gray-400 items-start mr-4">
           <FiDollarSign />
         </span>
-        <p className="font-sans leading-5 text-md text-gray-500">
+        <p className="font-sans leading-5 text-base text-gray-500">
           Cash on Delivery Available
         </p>
       </li>
@@ -41,7 +41,7 @@ const Card = () => {
         <span className="text-xl text-gray-400 items-start mr-4">
           <FiRepeat />
         </span>
-        <p className="font-sans leading-5 text-md text-gray-500">
+        <p className="font-sans leading-5 text-base text-gray-500">
           <span className="font-semibold">7</span> Days returns money back
           guarantee
         </p>
@@ -51,7 +51,7 @@ const Card = () => {
         <span className="text-xl text-gray-400 items-start mr-4">
           <FiShieldOff />
         </span>
-        <p className="font-sans leading-5 text-md text-gray-500">
+        <p className="font-sans leading-5 text-base text-gray-500">
           Warranty not available this item
         </p>
       </li>
@@ -59,7 +59,7 @@ const Card = () => {
         <span className="text-xl text-gray-400 items-start mr-4">
           <FiSun />
         </span>
-        <p className="font-sans leading-5 text-md text-gray-500">
+        <p className="font-sans leading-5 text-base text-gray-500">
           Guaranteed 100% organic from natural products.
         </p>
       </li>
@@ -68,7 +68,7 @@ const Card = () => {
         <span className="text-xl text-gray-400 items-start mr-4">
           <FiMapPin />
         </span>
-        <p className="font-sans leading-5 text-md text-gray-500">
+        <p className="font-sans leading-5 text-base text-gray-500">
           Delivery from our pick point Cecilia Chapman, 561-4535 Nulla LA,
           United States 96522
         </p>

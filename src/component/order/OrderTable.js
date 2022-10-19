@@ -2,7 +2,7 @@ import React from 'react';
 
 const OrderTable = ({ data }) => {
   return (
-    <tbody className="bg-white divide-y divide-gray-100 text-serif text-md">
+    <tbody className="bg-white divide-y divide-gray-100 text-serif text-base">
       {data?.cart?.map((item, i) => (
         <tr key={i}>
           <th className="px-6 py-1 whitespace-nowrap font-normal text-gray-500 text-left">

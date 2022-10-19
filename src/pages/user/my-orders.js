@@ -70,7 +70,7 @@ const MyOrders = () => {
                 <span className="flex justify-center my-30 pt-16 text-primary font-semibold text-6xl">
                   <IoBagHandle />
                 </span>
-                <h2 className="font-medium text-md my-4 text-gray-600">
+                <h2 className="font-medium text-base my-4 text-gray-600">
                   You Have no order Yet!
                 </h2>
               </div>
@@ -128,7 +128,7 @@ const MyOrders = () => {
                           {data?.orders?.map((order) => (
                             <tr key={order._id}>
                               <OrderHistory order={order} />
-                              <td className="px-5 py-3 whitespace-nowrap text-right text-md">
+                              <td className="px-5 py-3 whitespace-nowrap text-right text-base">
                                 <Link href={`/order/${order._id}`}>
                                   <a className="px-3 py-1 bg-emerald-100 text-xs text-emerald-600 hover:bg-primary hover:text-white transition-all font-semibold rounded-full">
                                     Details

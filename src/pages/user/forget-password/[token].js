@@ -72,7 +72,7 @@ const ForgetPassword = () => {
             <h2 className="text-2xl font-bold font-serif">
               {showLogin ? 'Login' : 'Forget Password'}
             </h2>
-            <p className="text-md md:text-base text-gray-500 mt-2 mb-8 sm:mb-10">
+            <p className="text-base md:text-base text-gray-500 mt-2 mb-8 sm:mb-10">
               {showLogin
                 ? 'Login with your email and new password'
                 : 'Reset Your Password'}
@@ -142,7 +142,7 @@ const ForgetPassword = () => {
                           value === password.current ||
                           'The passwords do not match',
                       })}
-                      className="py-2 px-4 md:px-5 w-full appearance-none border text-md opacity-75 text-input rounded-md placeholder-body min-h-12 transition duration-200 focus:ring-0 ease-in-out bg-gray-100 border-gray-200 focus:outline-none focus:border-primary h-11 md:h-12"
+                      className="py-2 px-4 md:px-5 w-full appearance-none border text-base opacity-75 text-input rounded-md placeholder-body min-h-12 transition duration-200 focus:ring-0 ease-in-out bg-gray-100 border-gray-200 focus:outline-none focus:border-primary h-11 md:h-12"
                     />
 
                     <Error errorName={errors.confirm_password} />
@@ -153,7 +153,7 @@ const ForgetPassword = () => {
               <button
                 disabled={loading}
                 type="submit"
-                className="w-full text-center py-3 rounded bg-primary font-medium text-md text-white hover:bg-emerald-600 transition-all focus:outline-none my-1"
+                className="w-full text-center py-3 rounded bg-primary font-medium text-base text-white hover:bg-emerald-600 transition-all focus:outline-none my-1"
               >
                 {showLogin ? 'Login' : 'Reset Password'}
               </button>

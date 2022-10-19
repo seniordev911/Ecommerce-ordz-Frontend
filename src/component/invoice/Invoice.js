@@ -25,35 +25,35 @@ const Invoice = ({ data, printRef }) => {
                 </a>
               </Link>
             </h2>
-            <p className="text-md text-gray-500">
+            <p className="text-base text-gray-500">
               Ordrz, Dubai<br /> {' '}
             </p>
           </div>
         </div>
         <div className="flex lg:flex-row md:flex-row flex-col justify-between pt-4">
           <div className="mb-3 md:mb-0 lg:mb-0 flex flex-col">
-            <span className="font-bold font-serif text-md uppercase text-gray-600 block">
+            <span className="font-bold font-serif text-base uppercase text-gray-600 block">
               Date
             </span>
-            <span className="text-md text-gray-500 block">
+            <span className="text-base text-gray-500 block">
               {data.createdAt !== undefined && (
                 <span>{dayjs(data?.createdAt).format('MMMM D, YYYY')}</span>
               )}
             </span>
           </div>
           <div className="mb-3 md:mb-0 lg:mb-0 flex flex-col">
-            <span className="font-bold font-serif text-md uppercase text-gray-600 block">
+            <span className="font-bold font-serif text-base uppercase text-gray-600 block">
               Invoice No.
             </span>
-            <span className="text-md text-gray-500 block">
+            <span className="text-base text-gray-500 block">
               #{data?.invoice}
             </span>
           </div>
           <div className="flex flex-col lg:text-right text-left">
-            <span className="font-bold font-serif text-md uppercase text-gray-600 block">
+            <span className="font-bold font-serif text-base uppercase text-gray-600 block">
               Invoice To.
             </span>
-            <span className="text-md text-gray-500 block">
+            <span className="text-base text-gray-500 block">
               {data?.name}
               <br />
               {data?.address}
@@ -111,31 +111,31 @@ const Invoice = ({ data, printRef }) => {
       <div className="border-t border-b border-gray-100 p-10 bg-emerald-50">
         <div className="flex lg:flex-row md:flex-row flex-col justify-between pt-4">
           <div className="mb-3 md:mb-0 lg:mb-0  flex flex-col sm:flex-wrap">
-            <span className="mb-1 font-bold font-serif text-md uppercase text-gray-600 block">
+            <span className="mb-1 font-bold font-serif text-base uppercase text-gray-600 block">
               Payment Method
             </span>
-            <span className="text-md text-gray-500 font-semibold font-serif block">
+            <span className="text-base text-gray-500 font-semibold font-serif block">
               {data?.paymentMethod}
             </span>
           </div>
           <div className="mb-3 md:mb-0 lg:mb-0  flex flex-col sm:flex-wrap">
-            <span className="mb-1 font-bold font-serif text-md uppercase text-gray-600 block">
+            <span className="mb-1 font-bold font-serif text-base uppercase text-gray-600 block">
               Shipping Cost
             </span>
-            <span className="text-md text-gray-500 font-semibold font-serif block">
+            <span className="text-base text-gray-500 font-semibold font-serif block">
               {Math.round(data.shippingCost)}.00د.إ
             </span>
           </div>
           <div className="mb-3 md:mb-0 lg:mb-0  flex flex-col sm:flex-wrap">
-            <span className="mb-1 font-bold font-serif text-md uppercase text-gray-600 block">
+            <span className="mb-1 font-bold font-serif text-base uppercase text-gray-600 block">
               Discount
             </span>
-            <span className="text-md text-gray-500 font-semibold font-serif block">
+            <span className="text-base text-gray-500 font-semibold font-serif block">
               {Math.round(data.discount)}.00د.إ
             </span>
           </div>
           <div className="flex flex-col sm:flex-wrap">
-            <span className="mb-1 font-bold font-serif text-md uppercase text-gray-600 block">
+            <span className="mb-1 font-bold font-serif text-base uppercase text-gray-600 block">
               Total Amount
             </span>
             <span className="text-2xl font-serif font-bold text-red-500 block">

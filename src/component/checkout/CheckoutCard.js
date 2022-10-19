@@ -16,7 +16,7 @@ const CheckoutCard = ({ item }) => {
       <div className="flex flex-col w-full overflow-hidden">
         <div className="flex items-center justify-between">
           <p className="mb-0">
-            <span className="text-md font-medium text-gray-700 text-heading line-clamp-1">
+            <span className="text-base font-medium text-gray-700 text-heading line-clamp-1">
               {item.title.substring(0, 5)}
             </span>
             <span className="text-xs text-gray-400 mb-2">
@@ -32,7 +32,7 @@ const CheckoutCard = ({ item }) => {
                 <FiMinus />
               </span>
             </div>
-            <p className="text-md font-semibold text-dark px-1">
+            <p className="text-base font-semibold text-dark px-1">
               {item.quantity}
             </p>
             <div
@@ -45,7 +45,7 @@ const CheckoutCard = ({ item }) => {
             </div>
           </div>
 
-          <div className="font-bold text-md text-heading leading-5">
+          <div className="font-bold text-base text-heading leading-5">
             <span>{(item.price * item.quantity).toFixed(2)}د.إ</span>
           </div>
         </div>

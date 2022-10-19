@@ -41,7 +41,7 @@ const CategoryCard = ({ title, icon, nested }) => {
           alt={title}
           aria-hidden="true"
         />
-        <div className="inline-flex items-center justify-between ml-3 text-md font-medium w-full hover:text-emerald-600">
+        <div className="inline-flex items-center justify-between ml-3 text-base font-medium w-full hover:text-emerald-600">
           {title}
           <span className="transition duration-700 ease-in-out inline-flex loading-none items-end text-gray-400">
             {show ? <IoChevronDownOutline /> : <IoChevronForwardOutline />}
@@ -54,7 +54,7 @@ const CategoryCard = ({ title, icon, nested }) => {
             <li key={children}>
               <a
                 onClick={() => handleSubCategory(children)}
-                className="flex items-center font-serif py-1 text-md text-gray-600 hover:text-emerald-600 cursor-pointer"
+                className="flex items-center font-serif py-1 text-base text-gray-600 hover:text-emerald-600 cursor-pointer"
               >
                 <span className="text-xs text-gray-500 pr-1">
                   <IoRemoveSharp />

@@ -5,20 +5,20 @@ const OrderHistory = ({ order }) => {
   return (
     <>
       <td className="px-5 py-3 leading-6 whitespace-nowrap">
-        <span className="uppercase text-md font-medium">
+        <span className="uppercase text-base font-medium">
           {order._id.substring(20, 24)}
         </span>
       </td>
       <td className="px-5 py-3 leading-6 text-center whitespace-nowrap">
-        <span className="text-md">
+        <span className="text-base">
           {dayjs(order.createdAt).format('MMMM D, YYYY')}
         </span>
       </td>
 
       <td className="px-5 py-3 leading-6 text-center whitespace-nowrap">
-        <span className="text-md">{order.paymentMethod}</span>
+        <span className="text-base">{order.paymentMethod}</span>
       </td>
-      <td className="px-5 py-3 leading-6 text-center whitespace-nowrap font-medium text-md">
+      <td className="px-5 py-3 leading-6 text-center whitespace-nowrap font-medium text-base">
         {order.status === 'Delivered' && (
           <span className="text-primary">{order.status}</span>
         )}
@@ -33,7 +33,7 @@ const OrderHistory = ({ order }) => {
         )}
       </td>
       <td className="px-5 py-3 leading-6 text-center whitespace-nowrap">
-        <span className="text-md font-bold">
+        <span className="text-base font-bold">
           {Math.round(order?.total)}.00د.إ
         </span>
       </td>

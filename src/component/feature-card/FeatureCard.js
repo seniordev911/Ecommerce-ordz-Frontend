@@ -17,7 +17,7 @@ const FeatureCard = () => {
             />
           </div>
           <div className="">
-            <span className="block font-serif text-md font-medium leading-5">
+            <span className="block font-serif text-base font-medium leading-5">
               {promo.title} {promo.info}
             </span>
           </div>

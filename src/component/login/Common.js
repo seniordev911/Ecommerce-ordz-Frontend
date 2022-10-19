@@ -43,7 +43,7 @@ const Common = ({ setModalOpen }) => {
         </div>
 
         <div className="flex justify-between flex-col lg:flex-row">
-          <button className="text-md inline-flex items-center cursor-pointer transition ease-in-out duration-300 font-semibold font-serif text-center justify-center rounded-md focus:outline-none text-gray-600 bg-gray-100 shadow-sm md:px-2 my-1 sm:my-1 md:my-1 lg:my-0 lg:px-3 py-4 md:py-3.5 lg:py-4 hover:text-white hover:bg-blue-600 h-11 md:h-12 w-full mr-2">
+          <button className="text-base inline-flex items-center cursor-pointer transition ease-in-out duration-300 font-semibold font-serif text-center justify-center rounded-md focus:outline-none text-gray-600 bg-gray-100 shadow-sm md:px-2 my-1 sm:my-1 md:my-1 lg:my-0 lg:px-3 py-4 md:py-3.5 lg:py-4 hover:text-white hover:bg-blue-600 h-11 md:h-12 w-full mr-2">
             <ImFacebook /> <span className="ml-2">Login With Facebook</span>
           </button>
 
@@ -51,7 +51,7 @@ const Common = ({ setModalOpen }) => {
             clientId={`${process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID}`}
             render={(renderProps) => (
               <button
-                className="text-md inline-flex items-center cursor-pointer transition ease-in-out duration-300 font-semibold font-serif text-center justify-center rounded-md focus:outline-none text-gray-600 bg-gray-100 shadow-sm md:px-2 my-1 sm:my-1 md:my-1 lg:my-0 lg:px-3 py-4 md:py-3.5 lg:py-4 hover:text-white hover:bg-red-500 h-11 md:h-12 w-full"
+                className="text-base inline-flex items-center cursor-pointer transition ease-in-out duration-300 font-semibold font-serif text-center justify-center rounded-md focus:outline-none text-gray-600 bg-gray-100 shadow-sm md:px-2 my-1 sm:my-1 md:my-1 lg:my-0 lg:px-3 py-4 md:py-3.5 lg:py-4 hover:text-white hover:bg-red-500 h-11 md:h-12 w-full"
                 onClick={renderProps.onClick}
                 disabled={renderProps.disabled}
               >
@@ -63,7 +63,7 @@ const Common = ({ setModalOpen }) => {
             cookiePolicy={'single_host_origin'}
           />
         </div>
-        <div className="text-center text-md text-gray-900 mt-4">
+        <div className="text-center text-base text-gray-900 mt-4">
           <div className="text-gray-500 mt-2.5">
             {showRegister ? 'Already have a account ?' : 'Not have a account ?'}
             <button

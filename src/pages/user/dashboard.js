@@ -88,7 +88,7 @@ const Dashboard = ({ title, description, children }) => {
                      </div>
                      
                       <Link href={item.href}>
-                        <a className="inline-flex  items-center justify-between ml-3 text-md font-medium w-full hover:text-emerald-600">
+                        <a className="inline-flex  items-center justify-between ml-3 text-base font-medium w-full hover:text-emerald-600">
                           {item.title}
                         </a>
                       </Link>
@@ -100,7 +100,7 @@ const Dashboard = ({ title, description, children }) => {
                     </span>{' '}
                     <button
                       onClick={handleLogOut}
-                      className="inline-flex ml-3 items-center justify-between text-md font-medium w-full hover:text-emerald-600"
+                      className="inline-flex ml-3 items-center justify-between text-base font-medium w-full hover:text-emerald-600"
                     >
                       Logout
                     </button>

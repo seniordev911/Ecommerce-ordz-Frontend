@@ -28,7 +28,7 @@ const Discount = ({ product, card }) => {
         <del
           className={
             card
-              ? 'sm:text-md font-normal text-base text-gray-400 ml-1'
+              ? 'sm:text-base font-normal text-base text-gray-400 ml-1'
               : 'text-lg font-normal text-gray-400 ml-1'
           }
         >

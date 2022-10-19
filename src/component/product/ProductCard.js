@@ -52,12 +52,12 @@ const ProductCard = ({ product }) => {
             <span className="text-gray-400 font-medium text-xs d-block mb-1">
               {product.unit}
             </span>
-            <h2 className="text-heading truncate mb-0 block text-md font-medium text-gray-600">
+            <h2 className="text-heading truncate mb-0 block text-base font-medium text-gray-600">
               <span className="line-clamp-2">{product.title}</span>
             </h2>
           </div>
 
-          <div className="flex justify-between items-center text-heading text-md sm:text-base space-s-2 md:text-base lg:text-xl">
+          <div className="flex justify-between items-center text-heading text-base sm:text-base space-s-2 md:text-base lg:text-xl">
             <Price product={product} card={true} />
             {inCart(product._id) ? (
               <div>
@@ -77,7 +77,7 @@ const ProductCard = ({ product }) => {
                             <IoRemove />
                           </span>
                         </button>
-                        <p className="text-md text-dark px-1 font-serif font-semibold">
+                        <p className="text-base text-dark px-1 font-serif font-semibold">
                           {item.quantity}
                         </p>
                         <button

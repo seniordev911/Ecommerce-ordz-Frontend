@@ -47,7 +47,7 @@ const ProductModal = ({ modalOpen, setModalOpen, product }) => {
 
               <Stock product={product} />
             </div>
-            <p className="text-md leading-6 text-gray-500 md:leading-6">
+            <p className="text-base leading-6 text-gray-500 md:leading-6">
               {product.description}
             </p>
             <div className="flex items-center mt-4">
@@ -84,7 +84,7 @@ const ProductModal = ({ modalOpen, setModalOpen, product }) => {
                 <button
                   onClick={() => handleAddItem(product)}
                   disabled={product.quantity < 1}
-                  className="text-md leading-4 inline-flex items-center cursor-pointer transition ease-in-out duration-300 font-semibold font-serif text-center justify-center border-0 border-transparent rounded-md focus-visible:outline-none focus:outline-none text-white px-4 ml-4 md:px-6 lg:px-8 py-4 md:py-3.5 lg:py-4 hover:text-white bg-primary hover:bg-emerald-600 w-full h-12"
+                  className="text-base leading-4 inline-flex items-center cursor-pointer transition ease-in-out duration-300 font-semibold font-serif text-center justify-center border-0 border-transparent rounded-md focus-visible:outline-none focus:outline-none text-white px-4 ml-4 md:px-6 lg:px-8 py-4 md:py-3.5 lg:py-4 hover:text-white bg-primary hover:bg-emerald-600 w-full h-12"
                 >
                   Add To Cart
                 </button>
@@ -93,7 +93,7 @@ const ProductModal = ({ modalOpen, setModalOpen, product }) => {
             <div className="flex flex-col mt-4">
               <div className="flex items-center justify-between space-s-3 sm:space-s-4 w-full">
                 <div>
-                  <span className="font-serif font-semibold py-1 text-md d-block">
+                  <span className="font-serif font-semibold py-1 text-base d-block">
                     <span className="text-gray-700">Category:</span>{' '}
                     <span className="text-gray-500">{product.children}</span>
                   </span>
@@ -103,7 +103,7 @@ const ProductModal = ({ modalOpen, setModalOpen, product }) => {
                 <div>
                   <button
                     onClick={() => handleMoreInfo(product.slug)}
-                    className="font-sans font-medium text-md text-orange-500"
+                    className="font-sans font-medium text-base text-orange-500"
                   >
                     More Info
                   </button>

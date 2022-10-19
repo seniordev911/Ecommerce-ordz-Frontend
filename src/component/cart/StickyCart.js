@@ -17,7 +17,7 @@ const StickyCart = () => {
           <span className="text-2xl mb-1 text-emerald-600">
             <IoBagHandleOutline />
           </span>
-          <span className="px-2 text-md font-serif font-medium">
+          <span className="px-2 text-base font-serif font-medium">
             {totalItems} Items
           </span>
         </div>

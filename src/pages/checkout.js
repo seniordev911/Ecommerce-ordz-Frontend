@@ -177,7 +177,7 @@ const Checkout = () => {
                     {showCard && (
                       <div className="mb-3">
                         <CardElement />{' '}
-                        <p className="text-red-400 text-md mt-1">{error}</p>
+                        <p className="text-red-400 text-base mt-1">{error}</p>
                       </div>
                     )}
                     <div className="grid grid-cols-6 gap-6">
@@ -208,7 +208,7 @@ const Checkout = () => {
                   <div className="grid grid-cols-6 gap-4 lg:gap-6 mt-10">
                     <div className="col-span-6 sm:col-span-3">
                       <Link href="/">
-                        <a className="bg-indigo-50 border border-indigo-100 rounded py-3 text-center text-md font-medium text-gray-700 hover:text-gray-800 hover:border-gray-300 transition-all flex justify-center font-serif w-full">
+                        <a className="bg-indigo-50 border border-indigo-100 rounded py-3 text-center text-base font-medium text-gray-700 hover:text-gray-800 hover:border-gray-300 transition-all flex justify-center font-serif w-full">
                           <span className="text-xl mr-2">
                             <IoReturnUpBackOutline />
                           </span>
@@ -220,7 +220,7 @@ const Checkout = () => {
                       <button
                         type="submit"
                         disabled={isEmpty || !stripe || isCheckoutSubmit}
-                        className="bg-primary hover:bg-emerald-600 border border-primary transition-all rounded py-3 text-center text-md font-serif font-medium text-white flex justify-center w-full"
+                        className="bg-primary hover:bg-emerald-600 border border-primary transition-all rounded py-3 text-center text-base font-serif font-medium text-white flex justify-center w-full"
                       >
                         {isCheckoutSubmit ? (
                           <span className="flex justify-center text-center">
@@ -266,14 +266,14 @@ const Checkout = () => {
                       <span className="flex justify-center my-auto text-gray-500 font-semibold text-4xl">
                         <IoBagHandle />
                       </span>
-                      <h2 className="font-medium font-serif text-md pt-2 text-gray-600">
+                      <h2 className="font-medium font-serif text-base pt-2 text-gray-600">
                         No Item Added Yet!
                       </h2>
                     </div>
                   )}
                 </div>
 
-                <div className="flex items-center mt-4 py-4 lg:py-4 text-md w-full font-semibold text-heading last:border-b-0 last:text-base last:pb-0">
+                <div className="flex items-center mt-4 py-4 lg:py-4 text-base w-full font-semibold text-heading last:border-b-0 last:text-base last:pb-0">
                   <form className="w-full">
                     {couponInfo.couponCode ? (
                       <span className="bg-emerald-50 px-4 py-3 leading-tight w-full rounded-md flex justify-between">
@@ -293,7 +293,7 @@ const Checkout = () => {
                         />
                         <button
                           onClick={handleCouponCode}
-                          className="md:text-md leading-4 inline-flex items-center cursor-pointer transition ease-in-out duration-300 font-semibold text-center justify-center border border-gray-200 rounded-md placeholder-white focus-visible:outline-none focus:outline-none px-5 md:px-6 lg:px-8 py-3 md:py-3.5 lg:py-3 mt-3 sm:mt-0 sm:ml-3 md:mt-0 md:ml-3 lg:mt-0 lg:ml-3 hover:text-white hover:bg-primary h-12 text-md lg:text-base w-full sm:w-auto"
+                          className="md:text-base leading-4 inline-flex items-center cursor-pointer transition ease-in-out duration-300 font-semibold text-center justify-center border border-gray-200 rounded-md placeholder-white focus-visible:outline-none focus:outline-none px-5 md:px-6 lg:px-8 py-3 md:py-3.5 lg:py-3 mt-3 sm:mt-0 sm:ml-3 md:mt-0 md:ml-3 lg:mt-0 lg:ml-3 hover:text-white hover:bg-primary h-12 text-base lg:text-base w-full sm:w-auto"
                         >
                           Apply
                         </button>
@@ -301,26 +301,26 @@ const Checkout = () => {
                     )}
                   </form>
                 </div>
-                <div className="flex items-center py-2 text-md w-full font-semibold text-gray-500 last:border-b-0 last:text-base last:pb-0">
+                <div className="flex items-center py-2 text-base w-full font-semibold text-gray-500 last:border-b-0 last:text-base last:pb-0">
                   Subtotal
                   <span className="ml-auto flex-shrink-0 text-gray-800 font-bold">
                     {cartTotal.toFixed(2)}د.إ
                   </span>
                 </div>
-                <div className="flex items-center py-2 text-md w-full font-semibold text-gray-500 last:border-b-0 last:text-base last:pb-0">
+                <div className="flex items-center py-2 text-base w-full font-semibold text-gray-500 last:border-b-0 last:text-base last:pb-0">
                   Shipping Cost
                   <span className="ml-auto flex-shrink-0 text-gray-800 font-bold">
                     {shippingCost.toFixed(2)}د.إ
                   </span>
                 </div>
-                <div className="flex items-center py-2 text-md w-full font-semibold text-gray-500 last:border-b-0 last:text-base last:pb-0">
+                <div className="flex items-center py-2 text-base w-full font-semibold text-gray-500 last:border-b-0 last:text-base last:pb-0">
                   Discount
                   <span className="ml-auto flex-shrink-0 font-bold text-orange-400">
                     {discountAmount.toFixed(2)}د.إ
                   </span>
                 </div>
                 <div className="border-t mt-4">
-                  <div className="flex items-center font-bold font-serif justify-between pt-5 text-md uppercase">
+                  <div className="flex items-center font-bold font-serif justify-between pt-5 text-base uppercase">
                     Total cost
                     <span className="font-serif font-extrabold text-lg">
                       {' '}

@@ -28,11 +28,11 @@ const CartItem = ({ item }) => {
           <div className="flex flex-col justify-between">
             <a
               onClick={closeCartDrawer}
-              className="truncate text-md font-medium text-gray-700 text-heading line-clamp-1"
+              className="truncate text-base font-medium text-gray-700 text-heading line-clamp-1"
             >
               {item.title}
             </a>
-            <div className="font-bold text-md md:text-base text-heading leading-5">
+            <div className="font-bold text-base md:text-base text-heading leading-5">
               <span>{(item.price * item.quantity).toFixed(2)}د.إ</span>
             </div>
           </div>
@@ -47,7 +47,7 @@ const CartItem = ({ item }) => {
                 <FiMinus />
               </span>
             </button>
-            <p className="text-md font-semibold text-dark px-1">
+            <p className="text-base font-semibold text-dark px-1">
               {item.quantity}
             </p>
             <button className="bg-emerald-400 rounded-md p-1" onClick={() => handleIncreaseQuantity(item)}>
