@@ -31,7 +31,7 @@ const InputShipping = ({ register, value, time, cost, handleShippingCost }) => {
               name="shippingOption"
               type="radio"
               value={value}
-              className="form-radio outline-none focus:ring-0 text-primary"
+              className="form-radio text-lg outline-none focus:ring-0 text-primary"
             />
           </div>
         </label>

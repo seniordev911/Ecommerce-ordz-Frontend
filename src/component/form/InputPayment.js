@@ -21,7 +21,7 @@ const InputPayment = ({ register, Icon, name, value, setShowCard }) => {
             type="radio"
             value={value}
             name="paymentMethod"
-            className="form-radio outline-none focus:ring-0 text-primary"
+            className="form-radio text-lg outline-none focus:ring-0 text-primary"
           />
         </div>
       </label>

@@ -18,8 +18,9 @@ const Footer = () => {
     state: { userInfo },
   } = useContext(UserContext);
 
-  return (
-    <div className="pb-16 lg:pb-0 xl:pb-0 bg-white">
+  return (<>
+   <div className=  "h-40 block sm:hidden"></div>
+   <div className="pb-16 hidden sm:block lg:pb-0 xl:pb-0 bg-white">
       <div className="mx-auto max-w-screen-2xl px-4 sm:px-10">
         <div className="grid grid-cols-2 md:grid-cols-7 xl:grid-cols-12 gap-5 sm:gap-9 lg:gap-11 xl:gap-7 py-10 lg:py-16 justify-between">
           <div className="pb-3.5 sm:pb-0 col-span-1 md:col-span-2 lg:col-span-3">
@@ -143,13 +144,14 @@ const Footer = () => {
             </Link>
             <p className="leading-7 font-sans text-sm text-gray-600 mt-3">
               <span>
-                987 Andre Plain Suite High Street 838, <br /> Lake Hestertown,
-                USA
+              Ordrz
+Sharjah
+United Arab Emirates
               </span>
               <br />
               <span>Tell: 02.356.1666</span>
               <br />
-              <span>Email: ccruidk@test.com</span>
+              <span>Email: support@ordrz.ae</span>
             </p>
           </div>
         </div>
@@ -262,7 +264,9 @@ Ordrz            </a>
           , All rights reserved.
         </p>
       </div>
-    </div>
+   </div>
+  </>
+   
   );
 };
 
