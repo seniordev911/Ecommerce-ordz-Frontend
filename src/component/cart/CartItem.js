@@ -23,7 +23,7 @@ const CartItem = ({ item }) => {
           alt={item.title}
         />
       </div>
-      <div className="flex justify-between  w-full overflow-hidden">
+      <div className="flex justify-between  flex-wrap w-full overflow-hidden">
         <Link href={`/product/${item.slug}`}>
           <div className="flex flex-col justify-between">
             <a
@@ -38,7 +38,7 @@ const CartItem = ({ item }) => {
           </div>
         </Link>
 
-        <div className="flex items-center justify-between">
+        <div className="flex items-center flex-wrap justify-between">
           <div className="h-8 w-22 md:w-24 gap-2 lg:w-24 flex flex-wrap items-center justify-evenly   text-gray-600 rounded-md">
             <button className="bg-emerald-50 p-1 rounded-md text-primary"
               onClick={() => updateItemQuantity(item.id, item.quantity - 1)}
@@ -56,14 +56,15 @@ const CartItem = ({ item }) => {
               </span>
             </button>
           </div>
-          <button
+         
+        </div>
+      </div>
+      <button
             onClick={() => removeItem(item.id)}
-            className="hover:text-red-600 absolute h-full rounded-r-lg px-2 right-0 bg-red-200 h-100 text-red-400 text-lg cursor-pointer"
+            className="hover:text-red-600 absolute right-0 h-full rounded-r-lg px-2  bg-red-200 h-100 text-red-400 text-lg cursor-pointer"
           >
             <FiTrash2 />
           </button> 
-        </div>
-      </div>
     </div>
   );
 };
