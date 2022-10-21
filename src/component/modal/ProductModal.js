@@ -25,7 +25,7 @@ const ProductModal = ({ modalOpen, setModalOpen, product }) => {
 
   return (
     <MainModal modalOpen={modalOpen} setModalOpen={setModalOpen}>
-      <div className="inline-block overflow-y-auto h-full align-middle transition-all transform bg-white shadow-xl rounded-2xl">
+      <div className="inline-block z-50 relative overflow-y-auto h-full align-middle transition-all transform bg-white shadow-xl rounded-2xl">
         <div className="flex flex-col lg:flex-row md:flex-row w-full max-w-4xl overflow-hidden">
           <div
             onClick={() => handleMoreInfo(product.slug)}

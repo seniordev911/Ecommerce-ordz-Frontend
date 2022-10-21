@@ -27,7 +27,8 @@ module.exports = withPWA({
       'fakestoreapi.com',
       'res.cloudinary.com',
       'lh3.googleusercontent.com',
-      '',
+      'sharjahcoop.ae',
+      'www.sharjahcoop.ae',
     ],
   },
 });

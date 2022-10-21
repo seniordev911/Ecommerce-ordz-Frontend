@@ -4,13 +4,13 @@ import { DefaultSeo as NextSeo } from 'next-seo';
 const DefaultSeo = () => {
   return (
     <NextSeo
-      title="Ordrz - React Grocery & Organic Food Store e-commerce Template"
+      title="Ordrz - Ordrz Store - Grocery & Organic Food Store"
       openGraph={{
         type: 'website',
         locale: 'en_IE',
         url: 'https://Ordrz-store.vercel.app/',
         site_name:
-          'Ordrz - React Grocery & Organic Food Store e-commerce Template',
+          'Ordrz Store - Grocery & Organic Food Store',
       }}
       twitter={{
         handle: '@handle',

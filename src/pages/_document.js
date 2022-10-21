@@ -12,12 +12,12 @@ class MyDocument extends Document {
           <link rel="icon" href="/favicon.png" />
           <meta
             property="og:title"
-            content="Ordrz - React Grocery & Organic Food Store e-commerce Template"
+            content="Ordrz -Ordrz Store - Grocery & Organic Food Store"
           />
           <meta property="og:type" content="eCommerce Website" />
           <meta
             property="og:description"
-            content="React Grocery & Organic Food Store e-commerce Template"
+            content="Ordrz Store - Grocery & Organic Food Store"
           />
           <meta
             property="og:url"
