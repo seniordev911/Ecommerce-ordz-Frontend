@@ -1,27 +1,32 @@
-import { useContext, useEffect, useState } from 'react';
-import Cookies from 'js-cookie';
-import Link from 'next/link';
-import Image from 'next/image';
-import dynamic from 'next/dynamic';
-import { useRouter } from 'next/router';
-import { useCart } from 'react-use-cart';
-import { IoSearchOutline } from 'react-icons/io5';
-import { FiShoppingCart, FiUser, FiBell } from 'react-icons/fi';
+import { useContext, useEffect, useState } from "react";
+import Cookies from "js-cookie";
+import Link from "next/link";
+import Image from "next/image";
+import dynamic from "next/dynamic";
+import { useRouter } from "next/router";
+import { useCart } from "react-use-cart";
+import { IoSearchOutline } from "react-icons/io5";
+import { FiShoppingCart, FiUser, FiBell } from "react-icons/fi";
 
 //internal import
-import NavbarPromo from '@layout/navbar/NavbarPromo';
-import { UserContext } from '@context/UserContext';
-import LoginModal from '@component/modal/LoginModal';
-import CartDrawer from '@component/drawer/CartDrawer';
-import { SidebarContext } from '@context/SidebarContext';
+import NavbarPromo from "@layout/navbar/NavbarPromo";
+import { UserContext } from "@context/UserContext";
+import LoginModal from "@component/modal/LoginModal";
+import CartDrawer from "@component/drawer/CartDrawer";
+import { SidebarContext } from "@context/SidebarContext";
+import ProductServices from "@services/ProductServices";
+import Loader from "react-spinners/BarLoader";
 
 const Navbar = () => {
-  const [imageUrl, setImageUrl] = useState('');
-  const [searchText, setSearchText] = useState('');
+  const [imageUrl, setImageUrl] = useState("");
+  const [searchText, setSearchText] = useState("");
   const [modalOpen, setModalOpen] = useState(false);
   const { toggleCartDrawer } = useContext(SidebarContext);
   const { totalItems } = useCart();
   const router = useRouter();
+  const [help, setHelp] = useState("");
+  const [products, setProducts] = useState([]);
+
 
   const {
     state: { userInfo },
@@ -31,17 +36,33 @@ const Navbar = () => {
     e.preventDefault();
     if (searchText) {
       router.push(`/search?query=${searchText}`, null, { scroll: false });
-      setSearchText('');
+      setSearchText("");
     } else {
       router.push(`/ `, null, { scroll: false });
-      setSearchText('');
+      setSearchText("");
     }
   };
-  let user = {name:'User'}
+  
+  const hadleOnchange = async (e) => {
+    const products = await ProductServices.getProducts({ title: e, limit: 10 });
+    setProducts(Array.from(products.products));
+  };
+
+  const openProductPage = (title)=>{
+    console.log('item clicked')
+    if (title) {
+      router.push(`/search?query=${title}`, null, { scroll: false });
+      setSearchText("");
+    } else {
+      router.push(`/ `, null, { scroll: false });
+      setSearchText("");
+    }
+  }
+  let user = { name: "User" };
   useEffect(() => {
-    if (Cookies.get('userInfo')) {
+    if (Cookies.get("userInfo")) {
       console.log(user);
-      user = JSON.parse(Cookies.get('userInfo'));
+      user = JSON.parse(Cookies.get("userInfo"));
       setImageUrl(user.image);
     }
   }, []);
@@ -52,17 +73,15 @@ const Navbar = () => {
       {modalOpen && (
         <LoginModal modalOpen={modalOpen} setModalOpen={setModalOpen} />
       )}
-      <div className='p-3 md:hidden flex justify-between items-center'>
+      <div className="p-3 md:hidden flex justify-between items-center">
         <div>
-        <h1 className='text-3xl mb-3 text-gray-800 font-medium'>
-           Hi, {userInfo?.name ? userInfo.name.split(" ")[0] : 'User'}
-         </h1>
-         <p className='text-gray-600 font-normal'>What would you buy today?</p>
-
+          <h1 className="text-3xl mb-3 text-gray-800 font-medium">
+            Hi, {userInfo?.name ? userInfo.name.split(" ")[0] : "User"}
+          </h1>
+          <p className="text-gray-600 font-normal">What would you buy today?</p>
         </div>
 
-       
-         <button
+        <button
           onClick={toggleCartDrawer}
           className="h-12 w-12 rounded-xl bg-primary  mr-5 relative whitespace-nowrap inline-flex items-center justify-center text-gray-50 text-lg"
         >
@@ -72,7 +91,7 @@ const Navbar = () => {
           <FiShoppingCart className="w-6 h-6 drop-shadow-xl" />
         </button>
       </div>
-     
+
       <div className="bg-white sm:bg-primary sticky top-0 z-20">
         <div className="max-w-screen-2xl mx-auto px-3 sm:px-10">
           <div className="top-bar h-24 lg:h-auto flex items-center justify-between py-4 mx-auto">
@@ -80,20 +99,20 @@ const Navbar = () => {
               <a className="mr-3 lg:mr-12 xl:mr-12 hidden md:hidden lg:block">
                 <Image
                   width={140}
-                  height={56  }
+                  height={56}
                   src="/logo/logo-light.svg"
                   alt="logo"
                 />
               </a>
             </Link>
-            <div className="w-full  transition-all duration-200 ease-in-out lg:flex lg:max-w-[520px] xl:max-w-[750px] 2xl:max-w-[900px] md:mx-12 lg:mx-4 xl:mx-0">
+            <div className="w-full relative transition-all duration-200 ease-in-out lg:flex lg:max-w-[520px] xl:max-w-[750px] 2xl:max-w-[900px] md:mx-12 lg:mx-4 xl:mx-0">
               <div className="w-full flex flex-col justify-center items-center flex-shrink-0 relative z-30">
                 <div className="flex flex-col mx-auto w-full">
                   <form
                     onSubmit={handleSubmit}
                     className="relative  overflow-hidden rounded-md w-full"
                   >
-                      <button
+                    <button
                       aria-label="Search"
                       type="submit"
                       className="outline-none text-xl text-gray-800 absolute top-0 left-0 end-0 w-12 md:w-14 h-full flex items-center justify-center transition duration-200 ease-in-out hover:text-heading focus:outline-none"
@@ -102,7 +121,19 @@ const Navbar = () => {
                     </button>
                     <label className="flex items-center py-0.5">
                       <input
+                        onFocus={() => {
+                          setHelp(true);
+                          console.log(help);
+                        }}
+                        onBlur={() => {
+                          setTimeout(() => {
+                            setHelp(false); 
+                          }, 1000);
+                        }}
                         onChange={(e) => setSearchText(e.target.value)}
+                        onKeyUp={(e) => {
+                          hadleOnchange(e.target.value);
+                        }}
                         value={searchText}
                         className="form-input w-full pl-12 appearance-none transition ease-in-out border text-input text-base font-sans rounded-xl min-h-10 h-14 duration-200 bg-gray-100 focus:ring-0 outline-none border-none focus:outline-none placeholder-gray-500 placeholder-opacity-75"
                         placeholder="Search by items name"
@@ -111,6 +142,31 @@ const Navbar = () => {
                   </form>
                 </div>
               </div>
+              <>
+                {help && (
+                  <div className=" absolute z-50 top-14 mt-4 overflow-auto h-72 rounded-md  w-full bg-white px-3 py-2">
+                   {!Boolean(products.length) && <Loader></Loader>}
+                    { products.map((value, index) => {
+                      return (
+                        <>
+                          <button onClick={()=>{console.log('clicked');
+                            openProductPage(value.title)}} className="flex items-center rounded-sm cursor-pointer hover:bg-gray-100 gap-14 p-3">
+                            <Image
+                              src={value.image}
+                              width={35}
+                              height={35}
+                              className="bg-gray-50 "
+                            />
+                            <p className="text-body font-semibold">
+                              {value.title}
+                            </p>
+                          </button>
+                        </>
+                      );
+                    })}
+                  </div>
+                )}
+              </>
             </div>
             <div className="hidden md:hidden md:items-center lg:flex xl:block absolute inset-y-0 right-0 pr-2 sm:static sm:inset-auto sm:ml-6 sm:pr-0">
               <button
