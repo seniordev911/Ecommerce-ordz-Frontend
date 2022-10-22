@@ -112,7 +112,7 @@ const CategoryCarousel = () => {
                   </div>
 
                   <h3 className="text-xs text-gray-600 mt-2 font-serif group-hover:text-primary">
-                    {category.parent}
+                    {category.parent.toLowerCase()}
                   </h3>
                 </div>
               </SwiperSlide>

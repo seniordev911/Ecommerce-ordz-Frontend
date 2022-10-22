@@ -5,6 +5,9 @@
 [type='radio']:checked {
   background-image: none;
 }
+*{
+  border: 1px solid red;
+}
 .StripeElement {
   box-sizing: border-box;
   height: 50px;

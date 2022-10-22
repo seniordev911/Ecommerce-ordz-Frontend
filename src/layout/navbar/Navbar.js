@@ -44,8 +44,8 @@ const Navbar = () => {
   };
   
   const hadleOnchange = async (e) => {
-    const products = await ProductServices.getProducts({ title: e, limit: 10 });
-    setProducts(Array.from(products.products));
+      const products = await ProductServices.getProducts({ title: e, limit: 10 });
+      setProducts(Array.from(products.products));
   };
 
   const openProductPage = (title)=>{
@@ -143,21 +143,21 @@ const Navbar = () => {
                 </div>
               </div>
               <>
-                {help && (
-                  <div className=" absolute z-50 top-14 mt-4 overflow-auto w-screen h-screen sm:h-72 rounded-md  sm:w-full bg-white px-3 py-2">
+                {true  && (
+                  <div className=" absolute z-50 top-14 mt-4  w-full h-screen sm:h-72 rounded-md overflow-auto  sm:w-full bg-white px-3 py-2">
                    {!Boolean(products.length) && <Loader></Loader>}
                     { products.map((value, index) => {
                       return (
                         <>
                           <button onClick={()=>{console.log('clicked');
-                            openProductPage(value.title)}} className="flex w-screen sm:w-full   items-center rounded-sm cursor-pointer hover:bg-gray-100 gap-5 p-3">
+                            openProductPage(value.title)}} className="flex w-full    items-center rounded-sm cursor-pointer hover:bg-gray-100 gap-5 p-3">
                             <Image
                               src={value.image}
                               width={35}
                               height={35}
                               className="bg-gray-50 "
                             />
-                            <p className="text-body h-6 whitespace-nowrap w-9/12 text-left  turncate ... font-semibold">
+                            <p className="text-sm sm:text-body h-6 whitespace-nowrap overflow-clip w-11/12  text-left   font-semibold">
                               {value.title}
                             </p>
                           </button>

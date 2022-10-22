@@ -17,8 +17,7 @@ const Card = () => {
           <FiTruck />
         </span>
         <p className="font-sans leading-5 text-base text-gray-500">
-          Free shipping apply to all orders over shipping{' '}
-          <span className="font-semibold">د.إ100</span>100د.إ
+          <span className="font-semibold">د.إ100</span>
         </p>
       </li>
       <li className="flex items-center py-3">

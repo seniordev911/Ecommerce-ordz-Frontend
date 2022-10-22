@@ -28,7 +28,6 @@ const Search = ({ products }) => {
           <div className="flex w-full">
             <div className="w-full">
               <div className="w-full grid grid-col gap-4 grid-cols-1 2xl:gap-6 xl:grid-cols-3 lg:grid-cols-3 md:grid-cols-2">
-                <Card />
               </div>
               <div className="relative">
                 <CategoryCarousel />
