@@ -16,8 +16,8 @@ import {
 } from 'react-share';
 import { useContext, useEffect } from 'react';
 
-//internal import
-import Layout from '@layout/Layout';
+/*  internal import
+ */import Layout from '@layout/Layout';
 import Tags from '@component/common/Tags';
 import Stock from '@component/common/Stock';
 import Price from '@component/common/Price';
@@ -38,10 +38,10 @@ const ProductScreen = ({ product, relatedProduct }) => {
     setIsLoading(false);
   }, [product]);
 
-  //comment this when using getServerSideProps
+/*    comment this when using getServerSideProps
   if (router.isFallback) {
     return <div>Loading...</div>;
-  }
+  } */
 
   return (
     <>
@@ -187,7 +187,7 @@ const ProductScreen = ({ product, relatedProduct }) => {
                             <ul className="flex mt-4">
                               <li className="flex items-center text-center border border-gray-100 rounded-full hover:bg-primary  mr-2 transition ease-in-out duration-500">
                                 <FacebookShareButton
-                                  url={`https://supermarket-plum.vercel.app/product/${router.query.slug}`}
+                                  url={`https: supermarket-plum.vercel.app/product/${router.query.slug}`}
                                   quote="Ordrz"
                                 >
                                   <FacebookIcon size={32} round />
@@ -195,7 +195,7 @@ const ProductScreen = ({ product, relatedProduct }) => {
                               </li>
                               <li className="flex items-center text-center border border-gray-100 rounded-full hover:bg-primary  mr-2 transition ease-in-out duration-500">
                                 <TwitterShareButton
-                                  url={`https://supermarket-plum.vercel.app/product/${router.query.slug}`}
+                                  url={`https: supermarket-plum.vercel.app/product/${router.query.slug}`}
                                   quote="Ordrz"
                                 >
                                   <TwitterIcon size={32} round />
@@ -203,7 +203,7 @@ const ProductScreen = ({ product, relatedProduct }) => {
                               </li>
                               <li className="flex items-center text-center border border-gray-100 rounded-full hover:bg-primary  mr-2 transition ease-in-out duration-500">
                                 <RedditShareButton
-                                  url={`https://supermarket-plum.vercel.app/product/${router.query.slug}`}
+                                  url={`https: supermarket-plum.vercel.app/product/${router.query.slug}`}
                                   quote="Ordrz"
                                 >
                                   <RedditIcon size={32} round />
@@ -211,7 +211,7 @@ const ProductScreen = ({ product, relatedProduct }) => {
                               </li>
                               <li className="flex items-center text-center border border-gray-100 rounded-full hover:bg-primary  mr-2 transition ease-in-out duration-500">
                                 <WhatsappShareButton
-                                  url={`https://supermarket-plum.vercel.app/product/${router.query.slug}`}
+                                  url={`https: supermarket-plum.vercel.app/product/${router.query.slug}`}
                                   quote="Ordrz"
                                 >
                                   <WhatsappIcon size={32} round />
@@ -219,7 +219,7 @@ const ProductScreen = ({ product, relatedProduct }) => {
                               </li>
                               <li className="flex items-center text-center border border-gray-100 rounded-full hover:bg-primary  mr-2 transition ease-in-out duration-500">
                                 <LinkedinShareButton
-                                  url={`https://supermarket-plum.vercel.app/product/${router.query.slug}`}
+                                  url={`https: supermarket-plum.vercel.app/product/${router.query.slug}`}
                                   quote="Ordrz"
                                 >
                                   <LinkedinIcon size={32} round />
@@ -262,35 +262,35 @@ const ProductScreen = ({ product, relatedProduct }) => {
   );
 };
 
-//you can use getServerSideProps alternative for getStaticProps and getStaticPaths
+/*  you can use getServerSideProps alternative for getStaticProps and getStaticPaths
+ */
+   export const getServerSideProps = async (context) => {
+    const { slug } = context.params;
+    const products = await ProductServices.getShowingProducts();
+    const product = await ProductServices.getProductBySlug(slug);
 
-// export const getServerSideProps = async (context) => {
-//   const { slug } = context.params;
-//   const products = await ProductServices.getShowingProducts();
-//   const product = await ProductServices.getProductBySlug(slug);
+    let relatedProduct= [];
+    if (slug) {
+      const selectProduct = products.find((product) => product.slug === slug);
+      relatedProduct = products.filter(
+        (product) => product.children === selectProduct.children
+      );
+    }
 
-//   let relatedProduct= [];
-//   if (slug) {
-//     const selectProduct = products.find((product) => product.slug === slug);
-//     relatedProduct = products.filter(
-//       (product) => product.children === selectProduct.children
-//     );
-//   }
+    return {
+      props: {
+        product,
+        relatedProduct,
+      },
+    };
+  };
 
-//   return {
-//     props: {
-//       product,
-//       relatedProduct,
-//     },
-//   };
-// };
-
-//use getStaticPaths and getStaticProps when in production this will make faster load data
-
+/*  use getStaticPaths and getStaticProps when in production this will make faster load data
+ *//* 
 export const getStaticProps = async (context) => {
   const { slug } = context.params;
-  // const product = await ProductServices.getProductBySlug(slug);
-  // const products = await ProductServices.getShowingProducts();
+    const product = await ProductServices.getProductBySlug(slug);
+    const products = await ProductServices.getShowingProducts();
 
   const [product, products] = await Promise.all([
     ProductServices.getProductBySlug(slug),
@@ -313,8 +313,8 @@ export const getStaticProps = async (context) => {
     revalidate: 60,
   };
 };
-
-export const getStaticPaths = async () => {
+ */
+/* export const getStaticPaths = async () => {
   const products = await ProductServices.getShowingProducts();
 
   const paths = products.map((product) => ({
@@ -323,5 +323,5 @@ export const getStaticPaths = async () => {
 
   return { paths, fallback: true };
 };
-
+ */
 export default ProductScreen;
