@@ -42,7 +42,7 @@ const Checkout = () => {
     cartTotal,
     isCheckoutSubmit,
   } = useCheckoutSubmit();
-
+  shippingCost = 10;
   return (
     <>
       <Layout title="Checkout" description="this is checkout page">
@@ -142,7 +142,7 @@ const Checkout = () => {
                         <Error errorName={errors.country} />
                       </div>
 
-                      <div className="col-span-6 sm:col-span-3 lg:col-span-2">
+                     {/*  <div className="col-span-6 sm:col-span-3 lg:col-span-2">
                         <InputArea
                           register={register}
                           label="ZIP / Postal"
@@ -151,10 +151,10 @@ const Checkout = () => {
                           placeholder="56148"
                         />
                         <Error errorName={errors.zipCode} />
-                      </div>
+                      </div> */}
                     </div>
 
-                    <Label label="Shipping Cost" />
+                   {/*  <Label label="Shipping Cost" />
                     <div className="grid grid-cols-6 gap-6">
                       <div className="col-span-6 sm:col-span-3">
                         <InputShipping
@@ -167,7 +167,7 @@ const Checkout = () => {
                         <Error errorName={errors.shippingOption} />
                       </div>
 
-                    </div>
+                    </div> */}
                   </div>
 
                   <div className="form-group mt-12">
