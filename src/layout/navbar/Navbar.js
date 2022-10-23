@@ -143,7 +143,7 @@ const Navbar = () => {
                 </div>
               </div>
               <>
-                {true  && (
+                {help  && (
                   <div className=" absolute z-50 top-14 mt-4  w-full h-screen sm:h-72 rounded-md overflow-auto  sm:w-full bg-white px-3 py-2">
                    {!Boolean(products.length) && <Loader></Loader>}
                     { products.map((value, index) => {
