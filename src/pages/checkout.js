@@ -95,7 +95,7 @@ const Checkout = () => {
                           
                           name="contact"
                           type="tel"
-                          value="+971 "
+                          placeholder="+971 ........."
                           
                         />
 
