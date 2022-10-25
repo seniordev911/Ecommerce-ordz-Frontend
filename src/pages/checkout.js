@@ -59,7 +59,7 @@ const Checkout = () => {
                       <div className="col-span-6 sm:col-span-3">
                         <InputArea
                           register={register}
-//                        
+                      
                           name="firstName"
                           type="text"
                           placeholder="First Name"
@@ -81,7 +81,7 @@ const Checkout = () => {
                       <div className="col-span-6 sm:col-span-3">
                         <InputArea
                           register={register}
-                          label="Email address"
+                          
                           name="email"
                           type="email"
                           placeholder="youremail@gmail.com"
@@ -92,10 +92,11 @@ const Checkout = () => {
                       <div className="col-span-6 sm:col-span-3">
                         <InputArea
                           register={register}
-                          label="Phone number"
+                          
                           name="contact"
                           type="tel"
-                          placeholder="+0971-6532956"
+                          value="+971 "
+                          
                         />
 
                         <Error errorName={errors.contact} />
@@ -112,10 +113,10 @@ const Checkout = () => {
                       <div className="col-span-6">
                         <InputArea
                           register={register}
-                          label="Street address"
+                          
                           name="address"
                           type="text"
-                          placeholder="Box No. 56148"
+                          placeholder="Street Address, Building No."
                         />
                         <Error errorName={errors.address} />
                       </div>
@@ -123,10 +124,10 @@ const Checkout = () => {
                       <div className="col-span-6 sm:col-span-6 lg:col-span-2">
                         <InputArea
                           register={register}
-                          label="City"
+                          
                           name="city"
                           type="text"
-                          placeholder="Ajman"
+                          placeholder="Area"
                         />
                         <Error errorName={errors.city} />
                       </div>
@@ -134,10 +135,10 @@ const Checkout = () => {
                       <div className="col-span-6 sm:col-span-3 lg:col-span-2">
                         <InputArea
                           register={register}
-                          label="Country"
+                          
                           name="country"
                           type="text"
-                          placeholder="Emirates"
+                          placeholder="City"
                         />
                         <Error errorName={errors.country} />
                       </div>
