@@ -59,10 +59,10 @@ const Checkout = () => {
                       <div className="col-span-6 sm:col-span-3">
                         <InputArea
                           register={register}
-                          label="First Name"
+//                        
                           name="firstName"
                           type="text"
-                          placeholder="John"
+                          placeholder="First Name"
                         />
                         <Error errorName={errors.firstName} />
                       </div>
@@ -70,10 +70,10 @@ const Checkout = () => {
                       <div className="col-span-6 sm:col-span-3">
                         <InputArea
                           register={register}
-                          label="Last name"
+                          
                           name="lastName"
                           type="text"
-                          placeholder="Doe"
+                          placeholder="Last name"
                         />
                         <Error errorName={errors.lastName} />
                       </div>
