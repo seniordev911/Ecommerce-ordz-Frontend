@@ -24,7 +24,7 @@ const MobileFooter = () => {
       <div className="flex flex-col h-full justify-between align-middle bg-white rounded cursor-pointer overflow-y-scroll flex-grow scrollbar-hide w-full">
         <CategoryDrawer className="w-6 h-6 drop-shadow-xl" />
       </div>
-      <div className="w-full px-3 flex z-40 fixed h-fit bottom-0">
+      <div className="w-full px-3 flex z-40 fixed h-fit bottom-0 mobile_footer_wrap">
       <footer className="lg:hidden w-full  bottom-0 bg-gray-50 mb-3  rounded-xl flex items-center justify-between  h-16 px-3 sm:px-10">
         <button
           aria-label="Bar"

@@ -12,6 +12,7 @@ import { UserContext } from '@context/UserContext';
 import OrderServices from '@services/OrderServices';
 import CouponServices from '@services/CouponServices';
 import { notifyError, notifySuccess } from '@utils/toast';
+import axios from 'axios';
 
 const useCheckoutSubmit = () => {
   const {
@@ -118,33 +119,42 @@ const useCheckoutSubmit = () => {
     };
 
     if (data.paymentMethod === 'Card') {
-      if (!stripe || !elements) {
-        return;
-      }
-
-      const { error, paymentMethod } = await stripe.createPaymentMethod({
-        type: 'card',
-        card: elements.getElement(CardElement),
-      });
-
-      console.log('error', error);
-
-      if (error && !paymentMethod) {
-        setError(error.message);
-        setIsCheckoutSubmit(false);
-      } else {
-        setError('');
-        const orderData = {
-          ...orderInfo,
-          cardInfo: paymentMethod,
-        };
-
-        handlePaymentWithStripe(orderData);
+      
+      const orderData = {...orderInfo};
+        handlePaymentWithTelr(orderData);
 
         // console.log('cardInfo', orderData);
         return;
-      }
     }
+
+    // stripe payment
+    // if (data.paymentMethod === 'Card') {
+    //   if (!stripe || !elements) {
+    //     return;
+    //   }
+
+    //   const { error, paymentMethod } = await stripe.createPaymentMethod({
+    //     type: 'card',
+    //     card: elements.getElement(CardElement),
+    //   });
+
+    //   console.log('error', error);
+
+    //   if (error && !paymentMethod) {
+    //     setError(error.message);
+    //     setIsCheckoutSubmit(false);
+    //   } else {
+    //     setError('');
+    //     const orderData = {
+    //       ...orderInfo,
+    //       cardInfo: paymentMethod,
+    //     };
+
+    //     handlePaymentWithStripe(orderData);
+
+    //     return;
+    //   }
+    // }
     if (data.paymentMethod === 'COD') {
       OrderServices.addOrder(orderInfo)
         .then((res) => {
@@ -161,6 +171,42 @@ const useCheckoutSubmit = () => {
         });
     }
   };
+
+  const handlePaymentWithTelr = async (order) => {
+    try{
+      OrderServices.createTelrPayment(order)
+      .then((res) => {
+        console.log(JSON.parse(res.result), "payment res");
+        const result = JSON.parse(res.result);
+        localStorage.setItem('orderInfo', JSON.stringify(order));
+        localStorage.setItem('telrRes', JSON.stringify(result));
+        window.open(result.order.url);
+        setIsCheckoutSubmit(false);
+        // OrderServices.addOrder(order)
+        //     .then((res) => {
+        //       router.push(`/order/${res._id}`);
+        //       notifySuccess('Your Order Confirmed!');
+        //       Cookies.remove('couponInfo');
+        //       emptyCart();
+        //       sessionStorage.removeItem('products');
+        //       setIsCheckoutSubmit(false);
+        //     })
+        //     .catch((err) => {
+        //       notifyError(err ? err?.response?.data?.message : err.message);
+        //       setIsCheckoutSubmit(false);
+        //     });
+      })
+      .catch((res) => {
+        console.log(res, "payment err")
+      })
+      
+      console.log(order, "payment form data");
+    }catch (err) {
+      console.log('err', err?.message);
+      notifyError(err ? err?.response?.data?.message : err.message);
+      setIsCheckoutSubmit(false);
+    }
+  }
 
   const handlePaymentWithStripe = async (order) => {
     try {

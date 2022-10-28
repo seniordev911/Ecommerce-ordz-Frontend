@@ -175,12 +175,12 @@ const Checkout = () => {
                     <h2 className="font-semibold font-serif text-base text-gray-700 pb-3">
                       03. Payment Details
                     </h2>
-                    {showCard && (
+                    {/* {showCard && (
                       <div className="mb-3">
                         <CardElement />{' '}
                         <p className="text-red-400 text-base mt-1">{error}</p>
                       </div>
-                    )}
+                    )} */}
                     <div className="grid grid-cols-6 gap-6">
                       <div className="col-span-6 sm:col-span-3">
                         <InputPayment

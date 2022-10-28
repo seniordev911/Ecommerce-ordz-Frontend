@@ -401,3 +401,35 @@ p:not(:last-of-type) {
   border: 1px solid #10b981;
   color: #fff;
 }
+
+/* add style */
+.home_categorys{
+  display: flex;
+  max-width: 1200px;
+  min-width: 980px;
+}
+.home_categorys li{
+  width: 19%;
+}
+.home_categories_wrap{
+  display: block;
+  width: 100%;
+}
+
+.mobile_footer_wrap{
+  padding-left: 0px;
+  padding-right: 0px;
+}
+
+.mobile_footer_wrap footer{
+  margin-bottom: 0px;
+}
+
+@media (max-width:1085px) {
+  .home_categories_wrap{
+    overflow-x: scroll;
+  }
+  .home_categorys{
+    margin-bottom: 10px;
+  }
+}

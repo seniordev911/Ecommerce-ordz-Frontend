@@ -9,6 +9,14 @@ const OrderServices = {
     return requests.post('/order/create-payment-intent', body);
   },
 
+  createTelrPayment(body) {
+    return requests.post('/order/telrpayment', body);
+  },
+
+  checkPayment(body) {
+    return requests.post('/order/checkpayment', body);
+  },
+
   getOrderByUser({ page = 1, limit = 8 }) {
     return requests.get(`/order?limit=${limit}&page=${page}`);
   },

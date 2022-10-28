@@ -176,7 +176,7 @@ const ProductScreen = ({ product, relatedProduct }) => {
                           </div>
 
                           {/* social share */}
-                          <div className="mt-8">
+                          {/* <div className="mt-8">
                             <h3 className="text-base font-semibold mb-1 font-serif">
                               Share your social network
                             </h3>
@@ -226,13 +226,13 @@ const ProductScreen = ({ product, relatedProduct }) => {
                                 </LinkedinShareButton>
                               </li>
                             </ul>
-                          </div>
+                          </div> */}
                         </div>
                       </div>
                       <div className="w-full xl:w-5/12 lg:w-6/12 md:w-5/12">
-                        <div className="mt-6 md:mt-0 lg:mt-0 bg-gray-50 border border-gray-100 p-4 lg:p-8 rounded-lg">
+                        {/* <div className="mt-6 md:mt-0 lg:mt-0 bg-gray-50 border border-gray-100 p-4 lg:p-8 rounded-lg">
                           <Card />
-                        </div>
+                        </div> */}
                       </div>
                     </div>
                   </div>
