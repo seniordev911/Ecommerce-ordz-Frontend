@@ -423,6 +423,7 @@ p:not(:last-of-type) {
 
 .mobile_footer_wrap footer{
   margin-bottom: 0px;
+  justify-content: space-around;
 }
 
 @media (max-width:1085px) {

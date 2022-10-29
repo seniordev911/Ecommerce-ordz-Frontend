@@ -23,7 +23,7 @@ const InputArea = ({
         )}
         <input
           {...register(`${name}`, {
-            required: `${label} is required!`,
+            required: `${placeholder} is required!`,
           })}
           defaultValue={defaultValue}
           type={type}

@@ -75,9 +75,9 @@ const Navbar = () => {
       )}
       <div className="p-3 md:hidden flex justify-between items-center">
         <div>
-          <h1 className="text-3xl mb-3 text-gray-800 font-medium">
+          {/* <h1 className="text-3xl mb-3 text-gray-800 font-medium">
             Hi, {userInfo?.name ? userInfo.name.split(" ")[0] : "User"}
-          </h1>
+          </h1> */}
           <p className="text-gray-600 font-normal">What would you buy today?</p>
         </div>
 
@@ -143,9 +143,9 @@ const Navbar = () => {
                 </div>
               </div>
               <>
-                {help  && (
+                {(help && (products.length > 0)) && (
                   <div className=" absolute z-50 top-14 mt-4  w-full h-screen sm:h-72 rounded-md overflow-auto  sm:w-full bg-white px-3 py-2">
-                   {!Boolean(products.length) && <Loader></Loader>}
+                   {!Boolean(products.length) && <Loader>hi</Loader>}
                     { products.map((value, index) => {
                       return (
                         <>
