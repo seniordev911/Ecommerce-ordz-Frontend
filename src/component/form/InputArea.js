@@ -9,6 +9,7 @@ const InputArea = ({
   type,
   placeholder,
   Icon,
+  field,
 }) => {
   return (
     <>
@@ -23,7 +24,7 @@ const InputArea = ({
         )}
         <input
           {...register(`${name}`, {
-            required: `${placeholder} is required!`,
+            required: `${field} is required!`,
           })}
           defaultValue={defaultValue}
           type={type}
