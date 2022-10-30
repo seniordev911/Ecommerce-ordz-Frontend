@@ -1,4 +1,4 @@
-import React from 'react';
+import React, {useEffect} from 'react';
 import dynamic from 'next/dynamic';
 import { CardElement } from '@stripe/react-stripe-js';
 import Link from 'next/link';
@@ -42,6 +42,7 @@ const Checkout = () => {
     cartTotal,
     isCheckoutSubmit,
   } = useCheckoutSubmit();
+
   shippingCost = 10;
   return (
     <>
@@ -138,7 +139,7 @@ const Checkout = () => {
                       </div>
 
                       <div className="col-span-6 sm:col-span-3 lg:col-span-2">
-                        <InputArea
+                        {/* <InputArea
                           register={register}
                           
                           name="country"
@@ -146,7 +147,7 @@ const Checkout = () => {
                           placeholder="Country"
                           field="Country"
                         />
-                        <Error errorName={errors.country} />
+                        <Error errorName={errors.country} /> */}
                       </div>
 
                      {/*  <div className="col-span-6 sm:col-span-3 lg:col-span-2">

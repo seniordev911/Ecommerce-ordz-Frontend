@@ -434,3 +434,9 @@ p:not(:last-of-type) {
     margin-bottom: 10px;
   }
 }
+
+@media (max-width:640px){
+  .footer_hidden_bottom{
+    height:64px;
+  }
+}
