@@ -67,7 +67,8 @@ const Navbar = () => {
       setImageUrl(user.image);
     }
     const page = router.asPath;
-    if(page === "/checkout"){
+    const width = window.innerWidth;
+    if(page === "/checkout" && width < 1000){
       setShowHi(false)
     } else{
       setShowHi(true);
@@ -91,19 +92,23 @@ const Navbar = () => {
           </>
         }
         </div>
-
-        <button
-          onClick={toggleCartDrawer}
-          className="h-12 w-12 rounded-xl bg-primary  mr-5 relative whitespace-nowrap inline-flex items-center justify-center text-gray-50 text-lg"
-        >
-          <span className="absolute z-10 top-0 right-0 inline-flex items-center justify-center p-1 h-5 w-5 text-xs font-bold leading-none text-red-100 transform translate-x-1/2 bg-red-500 rounded-full">
-            {totalItems}
-          </span>
-          <FiShoppingCart className="w-6 h-6 drop-shadow-xl" />
-        </button>
+        {
+          showHi && <>
+            <button
+            onClick={toggleCartDrawer}
+            className="h-12 w-12 rounded-xl bg-primary  mr-5 relative whitespace-nowrap inline-flex items-center justify-center text-gray-50 text-lg"
+          >
+            <span className="absolute z-10 top-0 right-0 inline-flex items-center justify-center p-1 h-5 w-5 text-xs font-bold leading-none text-red-100 transform translate-x-1/2 bg-red-500 rounded-full">
+              {totalItems}
+            </span>
+            <FiShoppingCart className="w-6 h-6 drop-shadow-xl" />
+            </button>
+          </>
+        }
+        
       </div>
 
-      { showHi && 
+      {showHi && 
         <div className="bg-white sm:bg-primary sticky top-0 z-20">
           <div className="max-w-screen-2xl mx-auto px-3 sm:px-10">
             <div className="top-bar h-24 lg:h-auto flex items-center justify-between py-4 mx-auto">
@@ -117,6 +122,7 @@ const Navbar = () => {
                   />
                 </a>
               </Link>
+              
               <div className="w-full relative transition-all duration-200 ease-in-out lg:flex lg:max-w-[520px] xl:max-w-[750px] 2xl:max-w-[900px] md:mx-12 lg:mx-4 xl:mx-0">
                 <div className="w-full flex flex-col justify-center items-center flex-shrink-0 relative z-30">
                   <div className="flex flex-col mx-auto w-full">
@@ -180,6 +186,7 @@ const Navbar = () => {
                   )}
                 </>
               </div>
+              
               <div className="hidden md:hidden md:items-center lg:flex xl:block absolute inset-y-0 right-0 pr-2 sm:static sm:inset-auto sm:ml-6 sm:pr-0">
                 <button
                   className="pr-5 text-white text-2xl font-bold"
@@ -232,7 +239,8 @@ const Navbar = () => {
 
           <NavbarPromo />
         </div>
-      }
+        }
+      
     </>
   );
 };
