@@ -66,7 +66,7 @@ const ProductScreen = ({ product, relatedProduct }) => {
                     <Link
                       href={`/search?category=${product.children
                         .toLowerCase()
-                        .replace('&', '')
+                        .replace('&', '@')
                         .split(' ')
                         .join('-')}`}
                     >
