@@ -110,12 +110,15 @@ export const getServerSideProps = async (context) => {
   let totalCount = 0;
   //service filter with parent category
   if (Category) {
-    products = data.filter(
-      (product) =>
-        product.parent.toLowerCase().replace('&', '').split(' ').join('-') ===
-        Category
-    );
-    totalCount = products.length;
+    // products = data.filter(
+    //   (product) =>
+    //     product.parent.toLowerCase().replace('&', '').split(' ').join('-') ===
+    //     Category
+    // );
+    // totalCount = products.length;
+    const result = await ProductServices.getProducts({children: Category.toUpperCase().replace('@', '&').split('-').join(' '), limit:500});
+    products = Array.from(result.products);
+    totalCount = result.totalDoc;
   }
   //service filter with child category
   if (category) {

@@ -24,7 +24,7 @@ const CategoryCarousel = () => {
     router.push(
       `/search?Category=${category
         .toLowerCase()
-        .replace('&', '')
+        .replace('&', '@')
         .split(' ')
         .join('-')}`
     );
