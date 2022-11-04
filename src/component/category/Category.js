@@ -1,10 +1,10 @@
-import { useContext } from 'react';
+import { useContext, useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { IoClose } from 'react-icons/io5';
 
 //internal import
-import { pages } from '@utils/data';
+import { sidebarPages } from '@utils/data';
 import useAsync from '@hooks/useAsync';
 import Loading from '@component/preloader/Loading';
 import { SidebarContext } from '@context/SidebarContext';
@@ -17,6 +17,8 @@ const Category = () => {
   const { data, loading, error } = useAsync(() =>
     CategoryServices.getShowingCategory()
   );
+  
+
 
   return (
     <div className="flex flex-col w-full h-full bg-white cursor-pointer scrollbar-hide">
@@ -74,7 +76,7 @@ const Category = () => {
               Pages
             </h3>
             <div className="relative grid gap-1 p-6">
-              {pages.map((item) => (
+              {sidebarPages.map((item) => (
                 <a
                   key={item.title}
                   href={item.href}
