@@ -116,7 +116,7 @@ export const getServerSideProps = async (context) => {
     //     Category
     // );
     // totalCount = products.length;
-    const result = await ProductServices.getProducts({children: Category.toUpperCase().replace('@', '&').split('-').join(' '), limit:500});
+    const result = await ProductServices.getProducts({children: Category.toUpperCase().replace('@', '&').split('-').join(' '), limit:200});
     products = Array.from(result.products);
     totalCount = result.totalDoc;
   }
@@ -127,7 +127,7 @@ export const getServerSideProps = async (context) => {
     //     product.children.toLowerCase().replace('&', '').split(' ').join('-') ===
     //     category
     // );
-    const result = await ProductServices.getProducts({children: category.toUpperCase().replace('@', '&').split('-').join(' '), limit:500});
+    const result = await ProductServices.getProducts({children: category.toUpperCase().replace('@', '&').split('-').join(' '), limit:200});
     products = Array.from(result.products);
     totalCount = result.totalDoc;
   }
@@ -135,7 +135,7 @@ export const getServerSideProps = async (context) => {
   //search result
   if (query) {
     
-    const result = await ProductServices.getProducts({ title: query, limit: 1000 });
+    const result = await ProductServices.getProducts({ title: query, limit: 200 });
     products = Array.from(result.products);
     // products = data.filter((product) =>
     //   product.title.toLowerCase().includes(query.toLowerCase())

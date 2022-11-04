@@ -264,39 +264,39 @@ const ProductScreen = ({ product, relatedProduct }) => {
 
 /*  you can use getServerSideProps alternative for getStaticProps and getStaticPaths
  */
-   export const getServerSideProps = async (context) => {
-    const { slug } = context.params;
-    const products = await ProductServices.getShowingProducts();
-    const product = await ProductServices.getProductBySlug(slug);
-    let relatedProduct= [];
-    if (slug) {
-      // const selectProduct = products.find((product) => product.slug === slug);
-      const selectProduct = product;
-      console.log(selectProduct, "selectProduct");
-      relatedProduct = products.filter(
-        (product) => product.children === selectProduct.children
-      );
-    }
+  //  export const getServerSideProps = async (context) => {
+  //   const { slug } = context.params;
+  //   const products = await ProductServices.getShowingProducts();
+  //   const product = await ProductServices.getProductBySlug(slug);
+  //   let relatedProduct= [];
+  //   if (slug) {
+  //     // const selectProduct = products.find((product) => product.slug === slug);
+  //     const selectProduct = product;
+  //     console.log(selectProduct, "selectProduct");
+  //     relatedProduct = products.filter(
+  //       (product) => product.children === selectProduct.children
+  //     );
+  //   }
 
-    return {
-      props: {
-        product,
-        relatedProduct,
-      },
-    };
-  };
+  //   return {
+  //     props: {
+  //       product,
+  //       relatedProduct,
+  //     },
+  //   };
+  // };
 
 /*  use getStaticPaths and getStaticProps when in production this will make faster load data
- *//* 
+ */
 export const getStaticProps = async (context) => {
   const { slug } = context.params;
     const product = await ProductServices.getProductBySlug(slug);
     const products = await ProductServices.getShowingProducts();
 
-  const [product, products] = await Promise.all([
-    ProductServices.getProductBySlug(slug),
-    ProductServices.getShowingProducts(),
-  ]);
+  // const [product, products] = await Promise.all([
+  //   ProductServices.getProductBySlug(slug),
+  //   ProductServices.getShowingProducts(),
+  // ]);
 
   let relatedProduct = [];
   if (slug) {
@@ -314,8 +314,8 @@ export const getStaticProps = async (context) => {
     revalidate: 60,
   };
 };
- */
-/* export const getStaticPaths = async () => {
+
+export const getStaticPaths = async () => {
   const products = await ProductServices.getShowingProducts();
 
   const paths = products.map((product) => ({
@@ -324,5 +324,5 @@ export const getStaticProps = async (context) => {
 
   return { paths, fallback: true };
 };
- */
+ 
 export default ProductScreen;
