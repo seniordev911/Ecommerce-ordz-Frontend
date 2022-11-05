@@ -131,30 +131,34 @@ const Home = ({ products, popularProducts, discountProducts }) => {
   );
 };
 
-export const getStaticProps = async () => {
+// export const getStaticProps = async () => {
+//   const products = await ProductServices.getShowingProducts();
+
+//   const popularProducts = products.filter((p) => p.discount === 0);
+//   const discountProducts = products.filter((p) => p.discount >= 5);
+
+//   return {
+//     props: {
+//       products: products,
+//       discountProducts: discountProducts,
+//       popularProducts: popularProducts.slice(0, 500),
+//     },
+//     revalidate: 60,
+//   };
+// };
+
+export const getServerSideProps = async () => {
   const products = await ProductServices.getShowingProducts();
 
   const popularProducts = products.filter((p) => p.discount === 0);
   const discountProducts = products.filter((p) => p.discount >= 5);
-
   return {
     props: {
       products: products,
       discountProducts: discountProducts,
       popularProducts: popularProducts.slice(0, 500),
     },
-    revalidate: 60,
   };
 };
-
-// export const getServerSideProps = async () => {
-//   const products = await ProductServices.getShowingProducts();
-
-//   return {
-//     props: {
-//       products,
-//     },
-//   };
-// };
 
 export default Home;
