@@ -116,9 +116,15 @@ export const getServerSideProps = async (context) => {
     //     Category
     // );
     // totalCount = products.length;
-    const result = await ProductServices.getProducts({children: Category.toUpperCase().replace('@', '&').split('-').join(' '), limit:200});
-    products = Array.from(result.products);
-    totalCount = result.totalDoc;
+    if(Category === "all"){
+      const result = await ProductServices.getProducts({children: "HOME & PERSONAL CARE", limit:200, status:'getall'});
+      products = Array.from(result.products);
+      totalCount = result.totalDoc;
+    } else {
+      const result = await ProductServices.getProducts({children: Category.toUpperCase().replace('@', '&').split('-').join(' '), limit:200});
+      products = Array.from(result.products);
+      totalCount = result.totalDoc;
+    }
   }
   //service filter with child category
   if (category) {

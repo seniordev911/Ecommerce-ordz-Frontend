@@ -33,8 +33,8 @@ const MobileFooter = () => {
             <FiHome className="w-6 h-6 drop-shadow-xl" />
           </a>
         </Link>
-        <Link href="/search">
-          <a className="text-xl text-gray-500" rel="noreferrer" aria-label="Home">
+        <Link href={`/search?Category=all`}>
+          <a className="text-xl text-gray-500" rel="noreferrer" aria-label="Search">
             {' '}
             <FiSearch className="w-6 h-6 drop-shadow-xl" />
           </a>
