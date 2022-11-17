@@ -21,11 +21,11 @@ const useCheckoutSubmit = () => {
   } = useContext(UserContext);
 
   const [error, setError] = useState('');
-  const [total, setTotal] = useState('');
+  const [total, setTotal] = useState(0);
   const [couponInfo, setCouponInfo] = useState({});
   const [minimumAmount, setMinimumAmount] = useState(0);
   const [showCard, setShowCard] = useState(false);
-  const [shippingCost, setShippingCost] = useState(0);
+  const [shippingCost, setShippingCost] = useState(10);
   const [discountAmount, setDiscountAmount] = useState(0);
   const [discountPercentage, setDiscountPercentage] = useState(0);
   const [discountProductType, setDiscountProductType] = useState('');
@@ -71,9 +71,14 @@ const useCheckoutSubmit = () => {
       0
     );
     let totalValue = '';
+    console.log(cartTotal, "cartTotal");
+    console.log(shippingCost, "shippingCost");
     let subTotal = (cartTotal + shippingCost).toFixed(2);
+    console.log(subTotal, "subTotal");
     let discountAmount = discountProductTotal * (discountPercentage / 100);
+    console.log(discountAmount, "discountAmount");
     totalValue = subTotal - discountAmount;
+    console.log(totalValue, "totalvalue")
     setDiscountAmount(discountAmount);
     setTotal(totalValue);
   }, [cartTotal, shippingCost, discountPercentage]);

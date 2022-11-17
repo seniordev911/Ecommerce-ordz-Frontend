@@ -43,7 +43,6 @@ const Checkout = () => {
     isCheckoutSubmit,
   } = useCheckoutSubmit();
 
-  shippingCost = 10;
   return (
     <>
       <Layout title="Checkout" description="this is checkout page">
@@ -332,7 +331,7 @@ const Checkout = () => {
                     Total cost
                     <span className="font-serif font-extrabold text-lg">
                       {' '}
-                      {Math.round(total)}.00د.إ
+                      {total.toFixed(2)}د.إ
                     </span>
                   </div>
                 </div>
