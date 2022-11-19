@@ -119,12 +119,12 @@ const CategoryCarousel = () => {
             ))}
           </div>
         )}
-        <button ref={prevRef} className="prev">
+        {/* <button ref={prevRef} className="prev">
           <IoChevronBackOutline />
         </button>
         <button ref={nextRef} className="next">
           <IoChevronForward />
-        </button>
+        </button> */}
       </Swiper>
     </>
   );

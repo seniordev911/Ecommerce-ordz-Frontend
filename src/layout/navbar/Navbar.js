@@ -27,6 +27,7 @@ const Navbar = () => {
   const [help, setHelp] = useState("");
   const [products, setProducts] = useState([]);
   const [showHi, setShowHi] = useState(true);
+  const [showSearchPageHeader, setShowSearchPageHeader] = useState(true);
   const [showSearchPart, setShowSearchPart] = useState(true);
 
 
@@ -91,10 +92,11 @@ const Navbar = () => {
       <div className="p-3 md:hidden flex justify-between items-center">
         <div>
         { showHi && <>
-            <h1 className="text-3xl mb-3 text-gray-800 font-medium">
-              Hi, {userInfo?.name ? userInfo.name.split(" ")[0] : "User"}
+            <h1 className="text-3xl mb-0 text-gray-800 font-medium">
+              {/* Hi, {userInfo?.name ? userInfo.name.split(" ")[0] : "User"} */}
+              Welcome
             </h1>
-            <p className="text-gray-600 font-normal">What would you buy today?</p>
+            {/* <p className="text-gray-600 font-normal">What would you buy today?</p> */}
           </>
         }
         </div>
