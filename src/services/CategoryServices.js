@@ -6,4 +6,4 @@ const CategoryServices = {
   },
 };
 
-export default  CategoryServices;
+export default CategoryServices;
